@@ -6,17 +6,29 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2021%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2021%20%E2%80%94%20Frecven%C8%9Be%3A%20stochezi%20num%C4%83rul%20apari%C8%9Biilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F21-frecvente-stochezi-numarul-aparitiilor%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Modelezi o distribuție pentru categorii numerotate. Reia accesul la poziții din cap. 19 și ideea de contor din cap. 20.
 
 **În planificare:** Modelul conceptual liniar – listă. **Competențele unității:** 1.1, 2.1, 3.1, 4.1, 5.1, 6.1.
 
 ## Concepte și pași
 
-O listă de frecvențe ține la poziția k numărul de apariții ale valorii k. O poziție de frecvență nu spune unde s-a aflat valoarea în lista originală. Dacă ai categorii 0, 1, 2, 3, aloci [0, 0, 0, 0]. Pentru un x valid, frecvente[x] = frecvente[x] + 1 actualizează o singură poziție. Validarea înainte de indexare este importantă: 4 nu are loc în listă, iar -1 ar însemna în Python ultima poziție, nu o categorie validă.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2021%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2021%20%E2%80%94%20Frecven%C8%9Be%3A%20stochezi%20num%C4%83rul%20apari%C8%9Biilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F21-frecvente-stochezi-numarul-aparitiilor%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Dacă n observații sunt parcurse și ai k categorii, inițializarea și afișarea pot costa O(k), actualizările O(n), iar lista ocupă O(k) spațiu. Poți calcula frecvențe și dintr-un flux, fără să păstrezi lista originală. În exemplu păstrăm lista ca să poți vedea ordinea inițială; construim separat distribuția. Verificarea utilă: suma frecvențelor plus numărul de coduri respinse trebuie să refacă totalul observațiilor.
+- O listă de frecvențe ține la poziția k numărul de apariții ale valorii k.
+    - O poziție de frecvență nu spune unde s-a aflat valoarea în lista originală.
+    - Dacă ai categorii 0, 1, 2, 3, aloci [0, 0, 0, 0].
+    - Pentru un x valid, frecvente[x] = frecvente[x] + 1 actualizează o singură poziție.
+    - Validarea înainte de indexare este importantă: 4 nu are loc în listă, iar -1 ar însemna în Python ultima poziție, nu o categorie validă.
 
-Operatorul `<` înseamnă „strict mai mic”. Dacă lista are 4 poziții, ultimul index este 3: condiția `x < len(frecvente)` acceptă 3, dar nu 4.
+- Dacă n observații sunt parcurse și ai k categorii, inițializarea și afișarea pot costa O(k), actualizările O(n), iar lista ocupă O(k) spațiu.
+    - Poți calcula frecvențe și dintr-un flux, fără să păstrezi lista originală.
+    - În exemplu păstrăm lista ca să poți vedea ordinea inițială; construim separat distribuția.
+    - Verificarea utilă: suma frecvențelor plus numărul de coduri respinse trebuie să refacă totalul observațiilor.
+
+- Operatorul `<` înseamnă „strict mai mic”.
+    - Dacă lista are 4 poziții, ultimul index este 3: condiția `x < len(frecvente)` acceptă 3, dar nu 4.
 
 ## Exemplu ghidat
 
@@ -65,6 +77,8 @@ Respinse: 1
 3. Afișează categoria cea mai frecventă dintre cele existente. La egalitate afișează codul mai mic; la nicio observație validă afișează un mesaj. Teste: [2, 2, 1] → 2; [1, 2] → 1; [−1, 9] → mesaj. Indiciu: după numărare, caută maximul frecvențelor în ordine de cod și păstrează prima poziție la egalitate.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2021%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2021%20%E2%80%94%20Frecven%C8%9Be%3A%20stochezi%20num%C4%83rul%20apari%C8%9Biilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F21-frecvente-stochezi-numarul-aparitiilor%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 Poți găsi ordinea datelor inițiale din distribuție? Dă două ordini diferite care produc aceleași frecvențe.
 

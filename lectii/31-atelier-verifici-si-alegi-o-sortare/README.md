@@ -6,15 +6,25 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2031%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2031%20%E2%80%94%20Atelier%3A%20verifici%20%C8%99i%20alegi%20o%20sortare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F31-atelier-verifici-si-alegi-o-sortare%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Testezi rezultatele și explici o alegere pe baza domeniului, dimensiunii și memoriei. Reia selecția (cap. 29) și frecvențele (cap. 30).
 
 **În planificare:** Metode de sortare a elementelor unei liste. **Competențele unității:** 1.2, 2.2, 3.2, 4.2, 5.2, 6.2.
 
 ## Concepte și pași
 
-O listă sortată crescător îndeplinește două condiții: vecinii sunt în ordine nedescrescătoare și rezultatul conține exact aceleași valori cu aceleași repetiții ca sursa. Lungimea singură nu dovedește a doua proprietate. Dacă testezi implementarea ta, poți calcula rezultatul de referință cu sorted din cap. 24, apoi verifica egalitatea. Nu folosi sorted în algoritmul pe care pretinzi că îl testezi. Cazuri utile: listă goală, un singur element, deja sortată, inversă, repetiții, negative și valori extreme.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2031%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2031%20%E2%80%94%20Atelier%3A%20verifici%20%C8%99i%20alegi%20o%20sortare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F31-atelier-verifici-si-alegi-o-sortare%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Pentru date întregi dintr-un interval mic, frecvențele pot face puține operații față de numărul de comparații al selecției. Când intervalul nu este mic sau sortezi valori cu zecimale, selecția bazată pe comparații poate funcționa fără vector de frecvențe. În practică, Python oferă sorted; în atelier studiezi metodele ca să poți argumenta diferențele.
+- O listă sortată crescător îndeplinește două condiții: vecinii sunt în ordine nedescrescătoare și rezultatul conține exact aceleași valori cu aceleași repetiții ca sursa.
+    - Lungimea singură nu dovedește a doua proprietate.
+    - Dacă testezi implementarea ta, poți calcula rezultatul de referință cu sorted din cap. 24, apoi verifica egalitatea.
+    - Nu folosi sorted în algoritmul pe care pretinzi că îl testezi.
+    - Cazuri utile: listă goală, un singur element, deja sortată, inversă, repetiții, negative și valori extreme.
+
+- Pentru date întregi dintr-un interval mic, frecvențele pot face puține operații față de numărul de comparații al selecției.
+    - Când intervalul nu este mic sau sortezi valori cu zecimale, selecția bazată pe comparații poate funcționa fără vector de frecvențe.
+    - În practică, Python oferă sorted; în atelier studiezi metodele ca să poți argumenta diferențele.
 
 ## Exemplu ghidat
 
@@ -73,6 +83,8 @@ Trecute: 4
 3. Construiește un mic set de teste pentru sortarea prin frecvențe pe 0–5, inclusiv un caz respins. Teste minime: [5, 0, 5] → [0, 5, 5]; [] → []; [6, 0] → mesaj. Indiciu: verifică rezultatele valide prin sorted, dar verifică separat contractul pentru intrările nevalide. Opțional: justifică alegerea dintre metode pentru 1000 de note întregi de la 1 la 10 și pentru cinci altitudini zecimale.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2031%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2031%20%E2%80%94%20Atelier%3A%20verifici%20%C8%99i%20alegi%20o%20sortare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F31-atelier-verifici-si-alegi-o-sortare%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 Ce verifică o referință comparativ cu testul că vecinii sunt în ordine? Care caz din set îți spune dacă ai păstrat repetițiile?
 

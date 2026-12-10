@@ -6,15 +6,26 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2012%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2012%20%E2%80%94%20Obiecte%3A%20construie%C8%99ti%20o%20dat%C4%83%20calendaristic%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F12-obiecte-construiesti-o-data-calendaristica%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Recunoști clasa, obiectul, membrii de date și metodele. Ai folosit deja punctul pe un text în cap. 2 și import în cap. 10.
 
 **În planificare:** Introducere în programarea orientată pe obiecte în limbaj de programare. **Competențele unității:** 1.4, 2.4, 3.4, 4.4, 5.4, 6.4.
 
 ## Concepte și pași
 
-O clasă descrie un tip de obiect: ce date au asemenea obiecte și ce operații oferă. Un obiect este o instanță concretă. Modulul datetime din biblioteca standard pune la dispoziție clasa date. datetime.date(an, luna, zi) construiește o dată. Poți crea mai multe obiecte din aceeași clasă; fiecare păstrează propriile valori.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2012%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2012%20%E2%80%94%20Obiecte%3A%20construie%C8%99ti%20o%20dat%C4%83%20calendaristic%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F12-obiecte-construiesti-o-data-calendaristica%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Punctul în zi.month cere un atribut (o valoare, fără paranteze), iar zi.isoformat() cere apelul unei metode (cu paranteze). O dată oferă atribute precum day, month, year și metoda isoformat, care întoarce text în forma AAAA-LL-ZZ. Metoda weekday() are convenția luni = 0, …, duminică = 6. O dată imposibilă, de exemplu 31 aprilie, produce ValueError: testul se face la creare, nu când o afișezi. Atributele unui date nu se rescriu direct; construiești un alt obiect.
+- O clasă descrie un tip de obiect: ce date au asemenea obiecte și ce operații oferă.
+    - Un obiect este o instanță concretă.
+    - Modulul datetime din biblioteca standard pune la dispoziție clasa date. datetime.date(an, luna, zi) construiește o dată.
+    - Poți crea mai multe obiecte din aceeași clasă; fiecare păstrează propriile valori.
+
+- Punctul în zi.month cere un atribut (o valoare, fără paranteze), iar zi.isoformat() cere apelul unei metode (cu paranteze).
+    - O dată oferă atribute precum day, month, year și metoda isoformat, care întoarce text în forma AAAA-LL-ZZ.
+    - Metoda weekday() are convenția luni = 0, …, duminică = 6.
+    - O dată imposibilă, de exemplu 31 aprilie, produce ValueError: testul se face la creare, nu când o afișezi.
+    - Atributele unui date nu se rescriu direct; construiești un alt obiect.
 
 ## Exemplu ghidat
 
@@ -61,6 +72,8 @@ Ziua saptamanii: 0
 3. Construiește două obiecte pentru începutul și sfârșitul unei lecturi. Afișează ambele date ISO și dacă sunt în aceeași zi a săptămânii. Teste: 1 și 8 martie 2027 → True; 1 și 2 martie → False. Indiciu: compară rezultatele metodelor, nu datele.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2012%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2012%20%E2%80%94%20Obiecte%3A%20construie%C8%99ti%20o%20dat%C4%83%20calendaristic%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F12-obiecte-construiesti-o-data-calendaristica%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 În prima.isoformat(), care este obiectul și care este metoda? Dă și un exemplu de acces fără paranteze.
 

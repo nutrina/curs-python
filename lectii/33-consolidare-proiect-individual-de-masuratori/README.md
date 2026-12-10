@@ -6,15 +6,24 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2033%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2033%20%E2%80%94%20Consolidare%3A%20proiect%20individual%20de%20m%C4%83sur%C4%83tori%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F33-consolidare-proiect-individual-de-masuratori%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Construiești modular un raport de teren: pregătești date din fișier, le organizezi ca listă și sintetizezi valorile. Reia cap. 9, 11, 17 și 24. Folosește exercițiul 2 ca remediere, iar exercițiul 3 ca extensie a proiectului.
 
 **În planificare:** Recapitulare și sistematizare. **Competențele unității:** 6.1, 6.2, 6.3, 6.4, 6.5.
 
 ## Concepte și pași
 
-Un proiect mic are etape: precizezi ce linii sunt valide; încarci datele; calculezi din listă; prezinți rezultatele. Pentru formatul de astăzi acceptăm valori întregi de una sau două cifre ASCII pe linie, fără semn, după eliminarea spațiilor. Lista cronologică păstrează observațiile pentru o eventuală verificare, iar la afișare poți folosi o copie sortată. Dintr-o listă goală nu calculezi media, după cum ai văzut în cap. 11.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2033%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2033%20%E2%80%94%20Consolidare%3A%20proiect%20individual%20de%20m%C4%83sur%C4%83tori%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F33-consolidare-proiect-individual-de-masuratori%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Testează câte un modul pe cazuri simple înainte să îl combini cu celelalte. Dacă rezultatul e neașteptat, afișează temporar lista după încărcare: dacă lista e greșită, verifică citirea; dacă lista e bună, verifică sumarul. Nu lăsa afișările de depanare în raportul final dacă ies din contractul convenit.
+- Un proiect mic are etape: precizezi ce linii sunt valide; încarci datele; calculezi din listă; prezinți rezultatele.
+    - Pentru formatul de astăzi acceptăm valori întregi de una sau două cifre ASCII pe linie, fără semn, după eliminarea spațiilor.
+    - Lista cronologică păstrează observațiile pentru o eventuală verificare, iar la afișare poți folosi o copie sortată.
+    - Dintr-o listă goală nu calculezi media, după cum ai văzut în cap. 11.
+
+- Testează câte un modul pe cazuri simple înainte să îl combini cu celelalte.
+    - Dacă rezultatul e neașteptat, afișează temporar lista după încărcare: dacă lista e greșită, verifică citirea; dacă lista e bună, verifică sumarul.
+    - Nu lăsa afișările de depanare în raportul final dacă ies din contractul convenit.
 
 ## Exemplu ghidat
 
@@ -94,6 +103,8 @@ Fara date valide
 3. Extinde proiectul: generează un raport text într-un alt fișier cu numărul de valori din intervalul 0–5 inclusiv și numărul celor peste 5. Teste: 6, x, 9, 3 → contoare 1 și 2; 0 și 5 → 2 și 0; numai x → 0 și 0. Indiciu: adaugă o funcție de numărare separată, apoi o etapă de scriere (cap. 17). Opțional: înlocuiește sorted cu selecția din cap. 29 și compară rezultatele.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2033%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2033%20%E2%80%94%20Consolidare%3A%20proiect%20individual%20de%20m%C4%83sur%C4%83tori%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F33-consolidare-proiect-individual-de-masuratori%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 Care sunt datele de intrare și ieșirea fiecărei funcții? Ai un test care lovește exact o limită și unul fără date valide?
 

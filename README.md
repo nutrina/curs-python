@@ -1,5 +1,9 @@
 # Informatică în Python — clasa a IX-a
 
+<!-- DOWNLOADS:BEGIN -->
+**Descarcă tot cursul:** [PDF](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.pdf) · [Markdown (.md)](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.md) · [Word (.docx)](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.docx)
+<!-- DOWNLOADS:END -->
+
 **Științe ale naturii · Curs pentru studiu individual · 2026–2027**
 
 Curs pentru studiu individual · Anul școlar 2026–2027 · 34 de ore a câte 50 de minute.
@@ -47,7 +51,19 @@ Capitolele păstrează săptămânile din tabelul „Planificare calendaristică
 
 ## Feedback
 
-Folosește **💬 Lasă feedback** de lângă „Exemplu ghidat” sau „Exerciții”. Se deschide un formular GitHub Issue cu lecția, secțiunea și sursa completate. Scrie observația și trimite-o din contul tău GitHub. **Issues sunt publice în acest repository**; nu include nume de elevi, date personale sau documente private.
+Folosește **💬 Lasă feedback** de lângă oricare dintre cele cinci secțiuni ale unei lecții. Se deschide un formular GitHub Issue cu lecția, secțiunea și sursa completate. Scrie observația și trimite-o din contul tău GitHub. **Issues sunt publice în acest repository**; nu include nume de elevi, date personale sau documente private.
+
+## Text scris de tine: blocuri protejate
+
+În fișierul Markdown, marchează textul care nu trebuie rescris cu două comentarii HTML, fiecare pe un rând propriu. Alege un ID unic în acel fișier:
+
+```md
+<!-- USER-LOCK:BEGIN nota-profesorului -->
+Textul meu rămâne aici exact cum l-am scris.
+<!-- USER-LOCK:END nota-profesorului -->
+```
+
+Textul se vede normal; marcajele nu se văd în lecția randată. Nu pune un bloc în altul. Regenerea păstrează blocul și marcajele identic, inclusiv spațiile și rândurile; verificarea oprește exportul automat dacă o modificare alterează, mută în alt fișier sau șterge un bloc deja publicat. Pentru a adăuga un bloc, publică tu textul și cele două marcaje înainte de următoarea regenerare. Nu pune în blocuri informații private: textul lecțiilor este public.
 
 ## Site static și PDF
 

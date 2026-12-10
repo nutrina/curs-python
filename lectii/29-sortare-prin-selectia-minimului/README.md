@@ -6,15 +6,27 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2029%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2029%20%E2%80%94%20Sortare%20prin%20selec%C8%9Bia%20minimului%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F29-sortare-prin-selectia-minimului%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Implementezi manual selecția minimului și justifici de ce partea stângă devine sortată. Reia indexarea (cap. 19 și 22), copiile (cap. 24) și O(n²) (cap. 3).
 
 **În planificare:** Metode de sortare a elementelor unei liste. **Competențele unității:** 1.2, 2.2, 3.2, 4.2, 5.2, 6.2.
 
 ## Concepte și pași
 
-La pasul i, pozițiile anterioare conțin deja cele mai mici i valori, în ordine. Cauți poziția minimului dintre i și ultima poziție inclusiv. Pornești presupunând că minimul este la i; pentru fiecare j ulterior actualizezi poziția numai dacă găsești o valoare mai mică. Schimbi apoi valorile de la i și de la poziția aleasă. O variabilă temporară păstrează vechea valoare de la i; altfel prima atribuire o pierde. Nu schimba în timpul căutării, ci doar după ce ai cercetat tot intervalul.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2029%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2029%20%E2%80%94%20Sortare%20prin%20selec%C8%9Bia%20minimului%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F29-sortare-prin-selectia-minimului%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Când au rămas zero sau o poziție nesortată, ai terminat. Într-o listă de n elemente, faci (n − 1) + (n − 2) + … + 1 comparații, adică n(n − 1)/2, inclusiv pentru o listă deja sortată. Este O(n²) timp; în afara listei sortate pe loc, algoritmul folosește O(1) spațiu suplimentar în acest model. Exemplul face intenționat o copie în O(n) spațiu pentru a păstra datele inițiale.
+- La pasul i, pozițiile anterioare conțin deja cele mai mici i valori, în ordine.
+    - Cauți poziția minimului dintre i și ultima poziție inclusiv.
+    - Pornești presupunând că minimul este la i; pentru fiecare j ulterior actualizezi poziția numai dacă găsești o valoare mai mică.
+    - Schimbi apoi valorile de la i și de la poziția aleasă.
+    - O variabilă temporară păstrează vechea valoare de la i; altfel prima atribuire o pierde.
+    - Nu schimba în timpul căutării, ci doar după ce ai cercetat tot intervalul.
+
+- Când au rămas zero sau o poziție nesortată, ai terminat.
+    - Într-o listă de n elemente, faci (n − 1) + (n − 2) + … + 1 comparații, adică n(n − 1)/2, inclusiv pentru o listă deja sortată.
+    - Este O(n²) timp; în afara listei sortate pe loc, algoritmul folosește O(1) spațiu suplimentar în acest model.
+    - Exemplul face intenționat o copie în O(n) spațiu pentru a păstra datele inițiale.
 
 ## Exemplu ghidat
 
@@ -63,6 +75,8 @@ Sortata: [1, 1, 4, 5]
 3. Adaptează selecția ca să sortezi descrescător și păstrează originalul. Teste: [2, −1, 2] → [2, 2, −1]; [] → []. Indiciu: reformulează ce valoare fixezi următoarea, fără să schimbi direcția parcurgerii.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2029%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2029%20%E2%80%94%20Sortare%20prin%20selec%C8%9Bia%20minimului%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F29-sortare-prin-selectia-minimului%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 De ce nu mai cauți minimul și în partea deja fixată? Explică ce rămâne adevărat după fiecare pas.
 

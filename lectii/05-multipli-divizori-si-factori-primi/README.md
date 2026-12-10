@@ -6,17 +6,32 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2005%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2005%20%E2%80%94%20Multipli%2C%20divizori%20%C8%99i%20factori%20primi%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F05-multipli-divizori-si-factori-primi%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Găsești multipli și divizori prin rest; descompui un număr în factori primi. Reia range din cap. 3 și //, %, while din cap. 4.
 
 **În planificare:** Prelucrări ale numerelor. **Competențele unității:** 1.2, 2.2, 3.2, 4.2, 5.2, 6.2.
 
 ## Concepte și pași
 
-Pentru numere pozitive, d divide n dacă n % d == 0. Atunci n este multiplu al lui d; poți și genera multipli înmulțind d cu 1, 2, 3, … . Un test la d = 0 nu este definit. Numerele prime sunt întregi mai mari decât 1 cu exact doi divizori pozitivi: 1 și numărul însuși. 1 nu este prim.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2005%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2005%20%E2%80%94%20Multipli%2C%20divizori%20%C8%99i%20factori%20primi%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F05-multipli-divizori-si-factori-primi%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Pentru a enumera divizorii unui n mic, încerci toți candidații de la 1 până la n. Pentru factori primi, pornești cu 2; împarți cât timp candidatul divide restul de descompus. Abia apoi treci la candidatul următor. Dacă un candidat compus ar divide restul, un factor mai mic al acestuia ar fi trebuit eliminat deja. Poți opri când d × d depășește restul: dacă restul mai mare decât 1 ar fi compus, ar avea un factor până la rădăcina sa. La final, acel rest este un ultim factor prim. Planifică o verificare: produsul factorilor trebuie să refacă n, inclusiv repetițiile.
+- Pentru numere pozitive, d divide n dacă n % d == 0.
+    - Atunci n este multiplu al lui d; poți și genera multipli înmulțind d cu 1, 2, 3, … .
+    - Un test la d = 0 nu este definit.
+    - Numerele prime sunt întregi mai mari decât 1 cu exact doi divizori pozitivi: 1 și numărul însuși.
+    - 1 nu este prim.
 
-Pentru a decide dacă `n > 1` este prim, cauți un divizor de la 2 în sus. Dacă nu găsești niciunul până la `d * d > n`, numărul este prim: pentru orice produs al unor factori mai mari decât 1, unul dintre factori nu depășește rădăcina numărului.
+- Pentru a enumera divizorii unui n mic, încerci toți candidații de la 1 până la n.
+    - Pentru factori primi, pornești cu 2; împarți cât timp candidatul divide restul de descompus.
+    - Abia apoi treci la candidatul următor.
+    - Dacă un candidat compus ar divide restul, un factor mai mic al acestuia ar fi trebuit eliminat deja.
+    - Poți opri când d × d depășește restul: dacă restul mai mare decât 1 ar fi compus, ar avea un factor până la rădăcina sa.
+    - La final, acel rest este un ultim factor prim.
+    - Planifică o verificare: produsul factorilor trebuie să refacă n, inclusiv repetițiile.
+
+- Pentru a decide dacă `n > 1` este prim, cauți un divizor de la 2 în sus.
+    - Dacă nu găsești niciunul până la `d * d > n`, numărul este prim: pentru orice produs al unor factori mai mari decât 1, unul dintre factori nu depășește rădăcina numărului.
 
 ## Exemplu ghidat
 
@@ -126,6 +141,8 @@ Intrare nevalida
 3. Afișează primii patru multipli pozitivi ai lui n, înaintea divizorilor. Teste: 3 → 3, 6, 9, 12; 1 → 1, 2, 3, 4. Indiciu: lucrează cu patru valori consecutive ale unui multiplicator. Opțional: numără încercările buclei de divizori pentru 12 și 999.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2005%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2005%20%E2%80%94%20Multipli%2C%20divizori%20%C8%99i%20factori%20primi%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F05-multipli-divizori-si-factori-primi%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 Poți explica diferența dintre „3 divide 12” și „3 este factor prim al lui 12”? Încearcă aceeași comparație folosind 4 în loc de 3.
 

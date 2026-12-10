@@ -13,6 +13,8 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / '.build'
 DIST = ROOT / 'dist'
+EXPORTS = ROOT / 'exports'
+GITHUB = 'https://github.com/nutrina/curs-python'
 
 
 def pages():
@@ -32,16 +34,54 @@ def site():
     assert (DIST / 'site' / 'index.html').is_file(), 'Missing site homepage'
 
 
+def intro_text():
+    intro = (ROOT / 'README.md').read_text(encoding='utf-8').split('\n## Cuprins', 1)[0]
+    return re.sub(r'<!-- DOWNLOADS:BEGIN -->.*?<!-- DOWNLOADS:END -->\n*', '', intro, flags=re.S).strip()
+
+
+def lesson_text(lesson, *, keep_feedback=False, online_files=False):
+    content = lesson.read_text(encoding='utf-8')
+    content = re.sub(r'^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$', '', content, flags=re.M)
+    if not keep_feedback:
+        content = re.sub(r'^\[💬 Lasă feedback\].*$', '', content, flags=re.M)
+    if online_files:
+        prefix = GITHUB + '/blob/main/' + lesson.parent.relative_to(ROOT).as_posix() + '/'
+        content = re.sub(r'\]\((exemple/[^)]+)\)', lambda m: '](' + prefix + m[1] + ')', content)
+    else:
+        content = re.sub(r'\[`([^`]+)`\]\(exemple/[^)]+\)', r'`\1`', content)
+    return content.strip()
+
+
+def combined(*, keep_feedback=True):
+    chapters = '\n\n'.join(lesson_text(lesson, keep_feedback=keep_feedback, online_files=True) for _, lesson in pages())
+    intro = intro_text().split('\n', 1)[1].strip()
+    return f'{intro}\n\n{chapters}\n'
+
+
+def downloads(browser):
+    import pypandoc
+    DIST.mkdir(parents=True, exist_ok=True)
+    EXPORTS.mkdir(parents=True, exist_ok=True)
+    md = DIST / 'Curs_Python_IX.md'
+    md.write_text(combined(), encoding='utf-8')
+    docx = DIST / 'Curs_Python_IX.docx'
+    pypandoc.convert_text(combined(keep_feedback=False), to='docx', format='gfm', outputfile=str(docx),
+                          extra_args=['--metadata=title:Informatică în Python — clasa a IX-a', '--toc', '--toc-depth=2'])
+    pdf(browser)
+    for suffix in ('md', 'docx', 'pdf'):
+        name = f'Curs_Python_IX.{suffix}'
+        shutil.copy2(DIST / name, EXPORTS / name)
+    print(EXPORTS)
+
+
 def printable():
     from markdown import markdown
     BUILD.mkdir(parents=True, exist_ok=True)
     path = BUILD / 'curs-pentru-tipar.html'
-    intro = (ROOT / 'README.md').read_text(encoding='utf-8').split('\n## Cuprins', 1)[0]
+    intro = intro_text()
     sections, toc = [], []
     for i, (title, lesson) in enumerate(pages(), 1):
-        content = lesson.read_text(encoding='utf-8')
-        content = re.sub(r'^\[💬 Lasă feedback\].*$|^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$', '', content, flags=re.M)
-        content = re.sub(r'\[`([^`]+)`\]\(exemple/[^)]+\)', r'`\1`', content)
+        content = lesson_text(lesson)
         toc.append(f'<li><a href="#lectia-{i}">{html.escape(title)}</a></li>')
         sections.append(f'<article id="lectia-{i}">{markdown(content, extensions=["fenced_code", "tables"])}</article>')
     path.write_text('''<!doctype html><html lang="ro"><head><meta charset="utf-8">
@@ -77,13 +117,15 @@ def pdf(browser):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('format', choices=['site', 'html-print', 'pdf'])
+    parser.add_argument('format', choices=['site', 'html-print', 'pdf', 'exports'])
     parser.add_argument('--browser')
     opts = parser.parse_args()
     if opts.format == 'site':
         site()
     elif opts.format == 'html-print':
         print(printable())
+    elif opts.format == 'exports':
+        downloads(opts.browser)
     else:
         pdf(opts.browser)
 

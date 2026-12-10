@@ -6,15 +6,28 @@
 
 ## Ținta orei
 
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2007%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2007%20%E2%80%94%20Atelier%3A%20probe%20experimentale%20%C3%AEn%20kituri%20egale%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F07-atelier-probe-experimentale-in-kituri-egale%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
 Modelezi o problemă interdisciplinară cu CMMDC, apoi verifici ce înseamnă rezultatul în context. Reia algoritmul cu resturi din cap. 6.
 
 **În planificare:** Prelucrări ale numerelor. **Competențele unității:** 1.2, 2.2, 3.2, 4.2, 5.2, 6.2.
 
 ## Concepte și pași
 
-Ai două tipuri de probe, x și y bucăți. Vrei cât mai multe kituri identice și nu vrei să rămână probe. Dacă alegi k kituri, k trebuie să dividă ambele cantități. Cel mai mare k posibil este CMMDC. După ce găsești k, conținutul unui kit este x // k și y // k. Datele inițiale trebuie păstrate separat de perechea rescrisă de Euclid. Verifici la final prin înmulțire: numărul de kituri × conținutul pe kit trebuie să refacă fiecare cantitate.
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2007%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2007%20%E2%80%94%20Atelier%3A%20probe%20experimentale%20%C3%AEn%20kituri%20egale%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F07-atelier-probe-experimentale-in-kituri-egale%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Pentru acest model acceptăm doar cantități pozitive. Când intrarea nu respectă modelul, mesajul explică restricția și nu încerci împărțirea. Reia cap. 2 pentru blocurile de validare. Aceeași idee se aplică la tăierea a două panglici în bucăți de lungime egală: acolo CMMDC reprezintă lungimea maximă, nu numărul maxim de bucăți.
+- Ai două tipuri de probe, x și y bucăți.
+    - Vrei cât mai multe kituri identice și nu vrei să rămână probe.
+    - Dacă alegi k kituri, k trebuie să dividă ambele cantități.
+    - Cel mai mare k posibil este CMMDC.
+    - După ce găsești k, conținutul unui kit este x // k și y // k.
+    - Datele inițiale trebuie păstrate separat de perechea rescrisă de Euclid.
+    - Verifici la final prin înmulțire: numărul de kituri × conținutul pe kit trebuie să refacă fiecare cantitate.
+
+- Pentru acest model acceptăm doar cantități pozitive.
+    - Când intrarea nu respectă modelul, mesajul explică restricția și nu încerci împărțirea.
+    - Reia cap. 2 pentru blocurile de validare.
+    - Aceeași idee se aplică la tăierea a două panglici în bucăți de lungime egală: acolo CMMDC reprezintă lungimea maximă, nu numărul maxim de bucăți.
 
 ## Exemplu ghidat
 
@@ -67,6 +80,8 @@ Control: 18 12
 3. Adaptează programul pentru două panglici cu lungimi exprimate în cm. Afișează lungimea maximă și numărul total de bucăți. Teste: (18, 12) → lungime 6, bucăți 5; (7, 5) → lungime 1, bucăți 12. Indiciu: întâi reformulează ce măsoară fiecare rezultat.
 
 ## Verificare proprie
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2007%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2007%20%E2%80%94%20Atelier%3A%20probe%20experimentale%20%C3%AEn%20kituri%20egale%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F07-atelier-probe-experimentale-in-kituri-egale%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
 Poți spune de ce cel mai mare divizor contează chiar dacă și k = 1 ar permite construirea kiturilor? Dacă nu, recitește cerința de maximizare.
 

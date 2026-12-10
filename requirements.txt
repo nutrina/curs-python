@@ -1,1 +1,3 @@
 mkdocs==1.6.1
+pypandoc-binary==1.17
+pypdf>=6.0,<7
