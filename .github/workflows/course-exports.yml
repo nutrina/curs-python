@@ -39,12 +39,14 @@ jobs:
           git cat-file -e "${BEFORE}^{commit}" 2>/dev/null || BEFORE=HEAD
           python -m unittest discover -s tools -p 'test_*.py'
           python tools/protected.py --base "$BEFORE"
-      - name: Compilează site-ul și cele trei exporturi
-        run: |
-          python -m pip install -r requirements.txt
-          python tools/build.py site
-          python tools/build.py exports
-          python tools/verify_exports.py
+      - name: Instalează dependențele
+        run: python -m pip install -r requirements.txt
+      - name: Compilează site-ul static
+        run: python tools/build.py site
+      - name: Generează PDF, Markdown și Word
+        run: python tools/build.py exports
+      - name: Verifică exporturile
+        run: python tools/verify_exports.py
       - name: Publică descărcările la adresele stabile din README
         run: |
           git fetch origin main

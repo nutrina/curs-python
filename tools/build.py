@@ -3,6 +3,7 @@
 import argparse
 import html
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -97,7 +98,7 @@ th,td {padding:.25em .5em;border:1px solid #c0c8d2} li {margin-bottom:.2em}
 
 def pdf(browser):
     fallback = Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
-    browser = browser or next((p for p in (shutil.which(x) for x in ('chromium', 'chromium-browser', 'google-chrome', 'chrome')) if p), None)
+    browser = browser or next((p for p in (shutil.which(x) for x in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'chrome')) if p), None)
     if not browser and fallback.is_file():
         browser = str(fallback)
     if not browser:
@@ -107,7 +108,11 @@ def pdf(browser):
     out = DIST / 'Curs_Python_IX.pdf'
     with tempfile.TemporaryDirectory(prefix='curs-print-') as profile:
         draft = Path(profile) / 'draft.pdf'
-        subprocess.run([browser, '--headless', '--disable-gpu', '--disable-background-networking', '--no-pdf-header-footer', f'--user-data-dir={profile}', f'--print-to-pdf={draft}', document.as_uri()], check=True, timeout=100, stdout=subprocess.DEVNULL)
+        args = [browser, '--headless', '--disable-gpu', '--disable-background-networking', '--no-pdf-header-footer', f'--user-data-dir={profile}', f'--print-to-pdf={draft}']
+        if os.environ.get('CI'):
+            args += ['--no-sandbox', '--disable-dev-shm-usage']  # GitHub-hosted Ubuntu blocks Chrome's user-namespace sandbox
+        print('PDF browser:', browser, flush=True)
+        subprocess.run(args + [document.as_uri()], check=True, timeout=180, stdout=subprocess.DEVNULL)
         with draft.open('rb') as f:
             if f.read(5) != b'%PDF-':
                 raise RuntimeError('Browser did not produce a PDF.')
