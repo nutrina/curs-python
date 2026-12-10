@@ -1,0 +1,23 @@
+/* Lightweight look for the course site */
+:root {
+  --md-text-font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.md-typeset { font-size: .78rem; line-height: 1.7; }
+.md-typeset h1 { font-weight: 700; letter-spacing: -.02em; margin-bottom: .6em; }
+.md-typeset h2 { font-weight: 650; letter-spacing: -.01em; margin-top: 2.2em; padding-top: .8em; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-header { box-shadow: none; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset pre > code { border-radius: 8px; }
+
+/* Feedback links: small pill under each section heading */
+.md-typeset a[href*="/issues/new"] {
+  display: inline-flex; align-items: center; gap: .3em;
+  font-size: .68rem; font-weight: 500; text-decoration: none;
+  padding: .15em .7em; border-radius: 999px;
+  color: var(--md-default-fg-color--light);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  transition: color .15s, border-color .15s, background .15s;
+}
+.md-typeset a[href*="/issues/new"]:hover {
+  color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color);
+  background: var(--md-accent-fg-color--transparent);
+}

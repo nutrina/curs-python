@@ -20,9 +20,14 @@ GITHUB = 'https://github.com/nutrina/curs-python'
 
 def pages():
     config = json.loads((ROOT / 'mkdocs.yml').read_text(encoding='utf-8'))
-    for item in config['nav'][1:]:
-        title, path = next(iter(item.items()))
-        yield title, ROOT / path
+    def walk(items):
+        for item in items:
+            title, value = next(iter(item.items()))
+            if isinstance(value, list):
+                yield from walk(value)
+            elif value != 'README.md':
+                yield title, ROOT / value
+    yield from walk(config['nav'])
 
 
 def site():
@@ -31,7 +36,10 @@ def site():
     shutil.copy2(ROOT / 'README.md', stage / 'README.md')
     shutil.copy2(ROOT / 'EXPORT.md', stage / 'EXPORT.md')
     shutil.copytree(ROOT / 'lectii', stage / 'lectii', dirs_exist_ok=True)
-    subprocess.run([sys.executable, '-m', 'mkdocs', 'build', '--strict'], cwd=ROOT, check=True)
+    shutil.copytree(ROOT / 'assets', stage / 'assets', dirs_exist_ok=True)
+    shutil.rmtree(DIST / 'site', ignore_errors=True)
+    zensical = Path(sys.executable).with_name('zensical')
+    subprocess.run([str(zensical) if zensical.exists() else 'zensical', 'build', '--clean', '-f', 'mkdocs.yml'], cwd=ROOT, check=True)
     assert (DIST / 'site' / 'index.html').is_file(), 'Missing site homepage'
 
 

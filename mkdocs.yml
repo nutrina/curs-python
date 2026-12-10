@@ -6,123 +6,204 @@
   "docs_dir": ".build/docs",
   "site_dir": "dist/site",
   "theme": {
-    "name": "mkdocs"
-  },
-  "validation": {
-    "links": {
-      "anchors": "warn"
-    }
+    "name": "material",
+    "language": "ro",
+    "font": {
+      "text": "Inter",
+      "code": "JetBrains Mono"
+    },
+    "palette": [
+      {
+        "media": "(prefers-color-scheme: light)",
+        "scheme": "default",
+        "primary": "white",
+        "accent": "indigo",
+        "toggle": {
+          "icon": "material/weather-night",
+          "name": "Mod întunecat"
+        }
+      },
+      {
+        "media": "(prefers-color-scheme: dark)",
+        "scheme": "slate",
+        "primary": "black",
+        "accent": "indigo",
+        "toggle": {
+          "icon": "material/weather-sunny",
+          "name": "Mod luminos"
+        }
+      }
+    ],
+    "features": [
+      "navigation.sections",
+      "navigation.footer",
+      "navigation.top",
+      "toc.follow",
+      "search.highlight",
+      "content.code.copy"
+    ]
   },
   "nav": [
     {
       "Cuprins": "README.md"
     },
     {
-      "01. Primul tău program Python": "lectii/01-primul-tau-program-python/README.md"
+      "Principii de elaborare a unui program": [
+        {
+          "01. Primul tău program Python": "lectii/01-primul-tau-program-python/README.md"
+        },
+        {
+          "02. Citire, decizii și reprezentări": "lectii/02-citire-decizii-si-reprezentari/README.md"
+        },
+        {
+          "03. Repetiții, module și costul unui algoritm": "lectii/03-repetitii-module-si-costul-unui-algoritm/README.md"
+        }
+      ]
     },
     {
-      "02. Citire, decizii și reprezentări": "lectii/02-citire-decizii-si-reprezentari/README.md"
+      "Prelucrări ale numerelor": [
+        {
+          "04. Cifre: extragere, adăugare și parcurgere": "lectii/04-cifre-extragere-adaugare-si-parcurgere/README.md"
+        },
+        {
+          "05. Multipli, divizori și factori primi": "lectii/05-multipli-divizori-si-factori-primi/README.md"
+        },
+        {
+          "06. CMMDC cu scăderi și cu resturi": "lectii/06-cmmdc-cu-scaderi-si-cu-resturi/README.md"
+        },
+        {
+          "07. Atelier: probe experimentale în kituri egale": "lectii/07-atelier-probe-experimentale-in-kituri-egale/README.md"
+        },
+        {
+          "08. Evaluare: numere și alegerea testelor": "lectii/08-evaluare-numere-si-alegerea-testelor/README.md"
+        }
+      ]
     },
     {
-      "03. Repetiții, module și costul unui algoritm": "lectii/03-repetitii-module-si-costul-unui-algoritm/README.md"
+      "Subprograme": [
+        {
+          "09. Funcții: din pași în subprograme": "lectii/09-functii-din-pasi-in-subprograme/README.md"
+        },
+        {
+          "10. Funcții de bibliotecă: măsurători și conversii": "lectii/10-functii-de-biblioteca-masuratori-si-conversii/README.md"
+        },
+        {
+          "11. Colecții și evaluare: subprograme": "lectii/11-colectii-si-evaluare-subprograme/README.md"
+        }
+      ]
     },
     {
-      "04. Cifre: extragere, adăugare și parcurgere": "lectii/04-cifre-extragere-adaugare-si-parcurgere/README.md"
+      "Introducere în programarea orientată pe obiecte": [
+        {
+          "12. Obiecte: construiești o dată calendaristică": "lectii/12-obiecte-construiesti-o-data-calendaristica/README.md"
+        },
+        {
+          "13. Obiecte care lucrează împreună": "lectii/13-obiecte-care-lucreaza-impreuna/README.md"
+        }
+      ]
     },
     {
-      "05. Multipli, divizori și factori primi": "lectii/05-multipli-divizori-si-factori-primi/README.md"
+      "Biblioteca Tkinter din Python pentru interfețe grafice": [
+        {
+          "14. Tkinter: fereastră, etichetă, buton și casetă": "lectii/14-tkinter-fereastra-eticheta-buton-si-caseta/README.md"
+        },
+        {
+          "15. Tkinter: grilă, pânză și casetă multilinie": "lectii/15-tkinter-grila-panza-si-caseta-multilinie/README.md"
+        }
+      ]
     },
     {
-      "06. CMMDC cu scăderi și cu resturi": "lectii/06-cmmdc-cu-scaderi-si-cu-resturi/README.md"
+      "Fișiere text": [
+        {
+          "16. Fișiere text: deschizi, citești și închizi": "lectii/16-fisiere-text-deschizi-citesti-si-inchizi/README.md"
+        },
+        {
+          "17. Curățarea datelor și scrierea unui raport": "lectii/17-curatarea-datelor-si-scrierea-unui-raport/README.md"
+        },
+        {
+          "18. Evaluare: obiecte, interfață și fișiere": "lectii/18-evaluare-obiecte-interfata-si-fisiere/README.md"
+        }
+      ]
     },
     {
-      "07. Atelier: probe experimentale în kituri egale": "lectii/07-atelier-probe-experimentale-in-kituri-egale/README.md"
+      "Modelul conceptual liniar – listă": [
+        {
+          "19. Liste: ordine, poziții și moduri de acces": "lectii/19-liste-ordine-pozitii-si-moduri-de-acces/README.md"
+        },
+        {
+          "20. Parcurgere fără memorarea tuturor valorilor": "lectii/20-parcurgere-fara-memorarea-tuturor-valorilor/README.md"
+        },
+        {
+          "21. Frecvențe: stochezi numărul aparițiilor": "lectii/21-frecvente-stochezi-numarul-aparitiilor/README.md"
+        }
+      ]
     },
     {
-      "08. Evaluare: numere și alegerea testelor": "lectii/08-evaluare-numere-si-alegerea-testelor/README.md"
+      "Clasa list din Python": [
+        {
+          "22. Clasa list și operatorii ei": "lectii/22-clasa-list-si-operatorii-ei/README.md"
+        },
+        {
+          "23. Metode: cauți, inserezi și ștergi": "lectii/23-metode-cauti-inserezi-si-stergi/README.md"
+        },
+        {
+          "24. Copii, ordine și metode noi": "lectii/24-copii-ordine-si-metode-noi/README.md"
+        },
+        {
+          "25. Atelier: curățarea unei liste de observații": "lectii/25-atelier-curatarea-unei-liste-de-observatii/README.md"
+        }
+      ]
     },
     {
-      "09. Funcții: din pași în subprograme": "lectii/09-functii-din-pasi-in-subprograme/README.md"
+      "Metode de generare sistematică a elementelor unei liste": [
+        {
+          "26. Generare prin filtrarea candidaților": "lectii/26-generare-prin-filtrarea-candidatilor/README.md"
+        },
+        {
+          "27. Generare dintr-o formulă: poziții la cădere": "lectii/27-generare-dintr-o-formula-pozitii-la-cadere/README.md"
+        },
+        {
+          "28. Generare recurentă: fiecare pas depinde de trecut": "lectii/28-generare-recurenta-fiecare-pas-depinde-de-trecut/README.md"
+        }
+      ]
     },
     {
-      "10. Funcții de bibliotecă: măsurători și conversii": "lectii/10-functii-de-biblioteca-masuratori-si-conversii/README.md"
+      "Metode de sortare a elementelor unei liste": [
+        {
+          "29. Sortare prin selecția minimului": "lectii/29-sortare-prin-selectia-minimului/README.md"
+        },
+        {
+          "30. Sortare cu listă de frecvențe": "lectii/30-sortare-cu-lista-de-frecvente/README.md"
+        },
+        {
+          "31. Atelier: verifici și alegi o sortare": "lectii/31-atelier-verifici-si-alegi-o-sortare/README.md"
+        },
+        {
+          "32. Evaluare: sortare și justificarea alegerii": "lectii/32-evaluare-sortare-si-justificarea-alegerii/README.md"
+        }
+      ]
     },
     {
-      "11. Colecții și evaluare: subprograme": "lectii/11-colectii-si-evaluare-subprograme/README.md"
-    },
-    {
-      "12. Obiecte: construiești o dată calendaristică": "lectii/12-obiecte-construiesti-o-data-calendaristica/README.md"
-    },
-    {
-      "13. Obiecte care lucrează împreună": "lectii/13-obiecte-care-lucreaza-impreuna/README.md"
-    },
-    {
-      "14. Tkinter: fereastră, etichetă, buton și casetă": "lectii/14-tkinter-fereastra-eticheta-buton-si-caseta/README.md"
-    },
-    {
-      "15. Tkinter: grilă, pânză și casetă multilinie": "lectii/15-tkinter-grila-panza-si-caseta-multilinie/README.md"
-    },
-    {
-      "16. Fișiere text: deschizi, citești și închizi": "lectii/16-fisiere-text-deschizi-citesti-si-inchizi/README.md"
-    },
-    {
-      "17. Curățarea datelor și scrierea unui raport": "lectii/17-curatarea-datelor-si-scrierea-unui-raport/README.md"
-    },
-    {
-      "18. Evaluare: obiecte, interfață și fișiere": "lectii/18-evaluare-obiecte-interfata-si-fisiere/README.md"
-    },
-    {
-      "19. Liste: ordine, poziții și moduri de acces": "lectii/19-liste-ordine-pozitii-si-moduri-de-acces/README.md"
-    },
-    {
-      "20. Parcurgere fără memorarea tuturor valorilor": "lectii/20-parcurgere-fara-memorarea-tuturor-valorilor/README.md"
-    },
-    {
-      "21. Frecvențe: stochezi numărul aparițiilor": "lectii/21-frecvente-stochezi-numarul-aparitiilor/README.md"
-    },
-    {
-      "22. Clasa list și operatorii ei": "lectii/22-clasa-list-si-operatorii-ei/README.md"
-    },
-    {
-      "23. Metode: cauți, inserezi și ștergi": "lectii/23-metode-cauti-inserezi-si-stergi/README.md"
-    },
-    {
-      "24. Copii, ordine și metode noi": "lectii/24-copii-ordine-si-metode-noi/README.md"
-    },
-    {
-      "25. Atelier: curățarea unei liste de observații": "lectii/25-atelier-curatarea-unei-liste-de-observatii/README.md"
-    },
-    {
-      "26. Generare prin filtrarea candidaților": "lectii/26-generare-prin-filtrarea-candidatilor/README.md"
-    },
-    {
-      "27. Generare dintr-o formulă: poziții la cădere": "lectii/27-generare-dintr-o-formula-pozitii-la-cadere/README.md"
-    },
-    {
-      "28. Generare recurentă: fiecare pas depinde de trecut": "lectii/28-generare-recurenta-fiecare-pas-depinde-de-trecut/README.md"
-    },
-    {
-      "29. Sortare prin selecția minimului": "lectii/29-sortare-prin-selectia-minimului/README.md"
-    },
-    {
-      "30. Sortare cu listă de frecvențe": "lectii/30-sortare-cu-lista-de-frecvente/README.md"
-    },
-    {
-      "31. Atelier: verifici și alegi o sortare": "lectii/31-atelier-verifici-si-alegi-o-sortare/README.md"
-    },
-    {
-      "32. Evaluare: sortare și justificarea alegerii": "lectii/32-evaluare-sortare-si-justificarea-alegerii/README.md"
-    },
-    {
-      "33. Consolidare: proiect individual de măsurători": "lectii/33-consolidare-proiect-individual-de-masuratori/README.md"
-    },
-    {
-      "34. Consolidare: proiect în echipă și predarea testelor": "lectii/34-consolidare-proiect-in-echipa-si-predarea-testelor/README.md"
+      "Recapitulare și sistematizare": [
+        {
+          "33. Consolidare: proiect individual de măsurători": "lectii/33-consolidare-proiect-individual-de-masuratori/README.md"
+        },
+        {
+          "34. Consolidare: proiect în echipă și predarea testelor": "lectii/34-consolidare-proiect-in-echipa-si-predarea-testelor/README.md"
+        }
+      ]
     }
   ],
   "markdown_extensions": [
-    "fenced_code",
+    "admonition",
     "tables",
-    "toc"
+    "toc",
+    "attr_list",
+    "pymdownx.superfences",
+    "pymdownx.highlight",
+    "pymdownx.inlinehilite"
+  ],
+  "extra_css": [
+    "assets/curs.css"
   ]
 }
