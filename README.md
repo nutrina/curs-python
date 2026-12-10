@@ -1,6 +1,8 @@
 # Informatică în Python — clasa a IX-a
 
 <!-- DOWNLOADS:BEGIN -->
+**Citește online:** [nutrina.github.io/curs-python](https://nutrina.github.io/curs-python/)
+
 **Descarcă tot cursul:** [PDF](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.pdf) · [Markdown (.md)](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.md) · [Word (.docx)](https://raw.githubusercontent.com/nutrina/curs-python/main/exports/Curs_Python_IX.docx)
 <!-- DOWNLOADS:END -->
 

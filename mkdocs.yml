@@ -1,6 +1,7 @@
 {
   "site_name": "Informatică în Python — clasa a IX-a",
   "site_description": "Curs pentru studiu individual",
+  "site_url": "https://nutrina.github.io/curs-python/",
   "repo_url": "https://github.com/nutrina/curs-python",
   "docs_dir": ".build/docs",
   "site_dir": "dist/site",
