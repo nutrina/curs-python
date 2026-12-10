@@ -1,0 +1,7 @@
+fisier = open("izvor16.txt", "r", encoding="utf-8")
+titlu = fisier.readline()
+rest = fisier.read()
+fisier.close()
+print("Titlu:", titlu.strip())
+print("Continut:")
+print(rest.strip())
