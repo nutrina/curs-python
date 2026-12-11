@@ -76,6 +76,8 @@ print("Ordonate:", ordoneaza_coduri(date))
 print("Pentru zero:", ordoneaza_coduri(genereaza(0)))
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 34_proiect.py`. Windows: `py -3 34_proiect.py`.
 Dacă în ghid ai folosit `python`, rulează `python 34_proiect.py`.
 
@@ -128,6 +130,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 - [Explorarea datelor cu pandas (Real Python, în engleză)](https://realpython.com/pandas-python-explore-dataset/) — vezi cum poți organiza datele în tabele.
 - [Grafice cu Matplotlib (Real Python, în engleză)](https://realpython.com/python-matplotlib-guide/) — explorează cum se construiește un grafic.
 - [Grafice cu Matplotlib (documentația Matplotlib, în engleză)](https://matplotlib.org/stable/tutorials/pyplot.html) — vezi cum poți desena un grafic dintr-o listă.
+- [Google Colab (în engleză)](https://colab.research.google.com/) — un caiet Python online, bun pentru proiecte cu date, NumPy, pandas și grafice. Cere un cont Google; folosește contul școlii, dacă ai unul.
 
 **Proiect opțional: compară două rulări.** Revino la regula inițială. Afișează, pentru fiecare cod, perechea numerelor de apariții din cele două rulări.
 

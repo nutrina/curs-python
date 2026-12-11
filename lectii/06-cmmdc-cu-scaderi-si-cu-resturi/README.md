@@ -75,6 +75,8 @@ else:
     print("Alege numere pozitive")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 06_euclid.py`
 - **Windows:** `py -3 06_euclid.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 06_euclid.py`.
 

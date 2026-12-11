@@ -56,6 +56,8 @@ print("Seara:", seara)
 print("Total:", dimineata + seara)
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 09_portii.py`
 - **Windows:** `py -3 09_portii.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 09_portii.py`.
 
@@ -108,6 +110,7 @@ Opțional, în afara orei. Nu se evaluează. Resursele de mai jos sunt în engle
 
 - [Definirea funcțiilor — Real Python](https://realpython.com/defining-your-own-python-function/): vezi alte exemple cu valori întoarse.
 - [Unde sunt accesibile numele](https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces): aprofundează diferența dintre numele locale și cele globale.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 
 Într-o copie, încearcă să schimbi `return total` în `print(total)`. Funcția afișează suma, dar fără `return` explicit întoarce `None`: nu ai un rezultat numeric de adunat.
 

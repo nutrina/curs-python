@@ -84,6 +84,15 @@ Articolele și cursurile sunt în engleză. Caută mai întâi termenul în mini
 - [CS50’s Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/) — încearcă un curs mai solicitant, cu exerciții de testare și depanare.
 - [The Python Tutorial](https://docs.python.org/3/tutorial/) — consultă documentația oficială după primele lecții, când vrei să verifici o regulă.
 
+## Unelte online (opționale)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Resurse%20suplimentare%3A%20Unelte%20online%20%28op%C8%9Bionale%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%20Resurse%20suplimentare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Unelte%20online%20%28op%C8%9Bionale%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Fghid%2Fresurse%2FREADME.md%23unelte-online-op%25C8%259Bionale%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Le folosești doar dacă vrei. Instalarea locală rămâne obligatorie.
+
+- [Python Tutor](https://pythontutor.com/python-compiler.html#mode=edit) — arată pas cu pas cum se execută codul și cum se schimbă variabilele. Util la bucle, funcții și sortări. Nu cere cont. Codul tău ajunge pe serverul lor, deci nu lipi date personale.
+- [Google Colab](https://colab.research.google.com/) — caiete Python online, cu NumPy, pandas și Matplotlib gata instalate. Potrivit pentru proiecte cu date, după curs. Cere un cont Google; un cont personal cere vârsta minimă de 16 ani, așa că folosește contul școlii, dacă există.
+
 ## Mini-glosar român–englez
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Resurse%20suplimentare%3A%20Mini-glosar%20rom%C3%A2n%E2%80%93englez&body=%2A%2ALec%C8%9Bia%3A%2A%2A%20Resurse%20suplimentare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Mini-glosar%20rom%C3%A2n%E2%80%93englez%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Fghid%2Fresurse%2FREADME.md%23mini-glosar-rom%25C3%25A2nenglez%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)

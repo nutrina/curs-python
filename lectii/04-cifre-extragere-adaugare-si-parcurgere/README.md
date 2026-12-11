@@ -63,6 +63,8 @@ else:
     print("Intrare nevalida")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 04_cifre.py`
 - **Windows:** `py -3 04_cifre.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 04_cifre.py`.
 

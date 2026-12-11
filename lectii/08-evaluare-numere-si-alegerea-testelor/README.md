@@ -45,6 +45,8 @@ for d in range(1, n + 1):
 print("Divizori pari:", contor)
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 08_antrenament.py`
 - **Windows:** `py -3 08_antrenament.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 08_antrenament.py`.
 

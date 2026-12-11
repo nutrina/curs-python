@@ -59,6 +59,8 @@ while len(termeni) < n:
 print("Termeni:", termeni)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 28_recurenta.py`. Windows: `py -3 28_recurenta.py`.
 Dacă în ghid ai folosit `python`, rulează `python 28_recurenta.py`.
 

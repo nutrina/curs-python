@@ -90,6 +90,8 @@ print("Selectie:", selectie(date) == referinta)
 print("Numarare:", prin_numarare(date) == referinta)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 31_teste_sortare.py`. Windows: `py -3 31_teste_sortare.py`.
 Dacă în ghid ai folosit `python`, rulează `python 31_teste_sortare.py`.
 

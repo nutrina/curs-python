@@ -51,6 +51,8 @@ for i in range(0, len(frunze)):
         print("Zi cu cel putin 4:", i + 1)
 ```
 
+<!-- sandbox -->
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 19_frunze.py` pe macOS/Linux sau `py -3 19_frunze.py` pe Windows.
 

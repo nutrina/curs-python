@@ -222,5 +222,9 @@
   ],
   "extra_css": [
     "assets/curs.css"
+  ],
+  "plugins": [
+    "search",
+    "markdown-exec"
   ]
 }

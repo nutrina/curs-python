@@ -54,6 +54,8 @@ else:
     print("Intrare nevalida")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 03_lectura.py`
 - **Windows:** `py -3 03_lectura.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 03_lectura.py`.
 
@@ -122,6 +124,7 @@ Opțional, în afara orei. Nu se evaluează. Resursele de mai jos sunt în engle
 
 - [Bucle `for` — Real Python](https://realpython.com/python-for-loop/): vezi mai multe exemple cu o limită precizată prin `range()`.
 - [Module — Real Python](https://realpython.com/python-modules-packages/): vezi cum poți pune cod refolosibil într-un fișier separat.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 
 **Două strategii, în afara exemplului:** compară suma prin adunări repetate cu formula matematică `n * (n + 1) / 2`. Pentru `4` zile, ambele dau `10`. Bucla face `n` adunări; formula face trei operații aritmetice pentru orice `n`. În ambele păstrezi un număr fix de valori în acest model.
 

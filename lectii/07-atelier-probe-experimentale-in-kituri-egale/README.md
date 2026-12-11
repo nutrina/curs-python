@@ -60,6 +60,8 @@ else:
     print("Cantitatile trebuie sa fie pozitive")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 07_kituri.py`
 - **Windows:** `py -3 07_kituri.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 07_kituri.py`.
 

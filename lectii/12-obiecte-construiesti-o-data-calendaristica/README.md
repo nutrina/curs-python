@@ -53,6 +53,8 @@ print("Aceeasi luna:", prima.month == a_doua.month)
 print("Ziua saptamanii:", prima.weekday())
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 12_calendar.py`
 - **Windows:** `py -3 12_calendar.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 12_calendar.py`.
 

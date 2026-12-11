@@ -65,6 +65,8 @@ for i in range(0, len(a) - 1):
 print("Sortata:", a)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 29_selectie.py`. Windows: `py -3 29_selectie.py`.
 Dacă în ghid ai folosit `python`, rulează `python 29_selectie.py`.
 
@@ -117,6 +119,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 
 - [Sortarea din Python (documentația Python, în engleză)](https://docs.python.org/3/howto/sorting.html) — compară metoda scrisă de tine cu `sorted()`.
 - [Sortarea unei liste (Real Python, în engleză)](https://realpython.com/python-sort/) — compară `sorted()` cu metoda `.sort()`.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 - Numără comparațiile pentru `n` cărți: întâi `n - 1`, apoi `n - 2`, până la `1`. Suma este `n * (n - 1) / 2`, chiar dacă lista era ordonată. Costul este notat `O(n²)`.
 - Schimbul cere o singură valoare salvată. Copia care protejează originalul cere însă loc pentru alte `n` valori.
 

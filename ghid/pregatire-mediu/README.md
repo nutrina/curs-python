@@ -181,3 +181,30 @@ Salut!
 ```
 
 Dacă vezi salutul, poți trece la [lecția 01](../../lectii/01-primul-tau-program-python/README.md). Dacă apare o eroare, caută mesajul la pasul 6.
+
+## 8. Rulare în browser (rezervă)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Preg%C4%83tirea%20mediului%20de%20lucru%3A%208.%20Rulare%20%C3%AEn%20browser%20%28rezerv%C4%83%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%20Preg%C4%83tirea%20mediului%20de%20lucru%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%208.%20Rulare%20%C3%AEn%20browser%20%28rezerv%C4%83%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Fghid%2Fpregatire-mediu%2FREADME.md%238-rulare-%25C3%25AEn-browser-rezerv%25C4%2583%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Pe site-ul cursului, multe lecții au sub exemplu un editor cu butonul **Run**. Codul rulează direct în browser, prin Pyodide.
+
+**Când folosești rularea în browser:**
+
+- vrei să încerci rapid o mică schimbare;
+- nu poți instala Python acum, de exemplu pe un calculator împrumutat sau pe telefon.
+
+**Când lucrezi local, pe calculatorul tău:**
+
+- la exerciții și teme;
+- la ferestre cu Tkinter (lecțiile 14–15);
+- la fișiere (lecțiile 16–18 și 33);
+- la proiecte.
+
+Instalarea și lucrul pe calculatorul tău fac parte din curs. Rularea în browser este doar o rezervă.
+
+**Ce trebuie să știi:**
+
+- La primul **Run** se descarcă aproximativ 6 MB. Durează câteva secunde, apoi browserul îi păstrează.
+- Ai nevoie de internet și de un browser recent (Chrome sau Firefox 112+, Safari 16.4+).
+- Dacă programul cere date cu `input()`, browserul deschide o fereastră mică. Scrii valoarea acolo și apeși **OK**.
+- Codul nu pleacă nicăieri: rulează doar în browserul tău. Nu ai nevoie de cont.
