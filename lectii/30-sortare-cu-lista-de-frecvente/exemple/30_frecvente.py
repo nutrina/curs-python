@@ -1,9 +1,9 @@
 scoruri = [5, 2, 0, 5, 2]
 frecvente = [0] * 6
 valide = True
-for x in scoruri:
-    if 0 <= x and x < len(frecvente):
-        frecvente[x] = frecvente[x] + 1
+for scor in scoruri:
+    if 0 <= scor and scor < len(frecvente):
+        frecvente[scor] = frecvente[scor] + 1
     else:
         valide = False
 if valide:

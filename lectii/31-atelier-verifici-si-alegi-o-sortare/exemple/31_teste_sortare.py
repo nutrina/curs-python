@@ -19,3 +19,19 @@ for date in teste:
     if bun:
         corecte = corecte + 1
 print("Trecute:", corecte)
+
+def prin_numarare(date):
+    frecvente = [0] * 6
+    for cod in date:
+        frecvente[cod] = frecvente[cod] + 1
+    rezultat = []
+    for cod in range(0, len(frecvente)):
+        for repetitie in range(0, frecvente[cod]):
+            rezultat.append(cod)
+    return rezultat
+
+date = [5, 0, 5]
+referinta = sorted(date)
+print("Ambele, pe", date)
+print("Selectie:", selectie(date) == referinta)
+print("Numarare:", prin_numarare(date) == referinta)

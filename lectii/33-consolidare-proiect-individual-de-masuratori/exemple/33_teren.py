@@ -7,13 +7,13 @@ def incarca(nume):
                 valori.append(int(text))
     return valori
 
-def afiseaza(valori):
-    if len(valori) == 0:
-        print("Fara date valide")
-    else:
-        print("Cronologic:", valori)
-        print("Ordonat:", sorted(valori))
-        print("Media:", round(sum(valori) / len(valori), 1))
+def media(valori):
+    return round(sum(valori) / len(valori), 1)
 
 date = incarca("teren33.txt")
-afiseaza(date)
+if len(date) == 0:
+    print("Fara date valide")
+else:
+    print("Cronologic:", date)
+    print("Ordonat:", sorted(date))
+    print("Media:", media(date))
