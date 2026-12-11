@@ -8,7 +8,7 @@
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Construiești o interfață în care un buton determină citirea unei casete și actualizarea unei etichete. Reia apelurile și obiectele din cap. 9 și 12. Ai nevoie de sesiune grafică locală și Python cu Tcl/Tk.
+În lecția 13 ai folosit obiecte dintr-un modul pentru date calendaristice. Acum folosești obiecte Tkinter ca să creezi o fereastră cu o casetă și un buton. Poți schimba mesajul din fereastră fără să repornești programul.
 
 **În planificare:** Biblioteca Tkinter din Python pentru interfețe grafice. **Competențele unității:** 1.4, 2.4, 3.4, 4.4, 5.4, 6.4.
 
@@ -16,89 +16,104 @@ Construiești o interfață în care un buton determină citirea unei casete și
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-- Înainte să copiezi codul, încearcă python3 -m tkinter (Windows: py -3 -m tkinter; adaptează dacă folosești python, cap. 1).
-    - Ar trebui să vezi o fereastră de probă; închide-o.
-    - Dacă apare ModuleNotFoundError pentru tkinter sau _tkinter, folosește un Python cu suport Tcl/Tk (în Linux poate fi un pachet separat, de exemplu python3-tk pe Debian/Ubuntu pentru Python-ul de sistem; cere ajutor dacă nu poți instala).
-    - Un mesaj despre display indică lipsa unei sesiuni grafice utilizabile.
-    - Nu folosi un terminal la distanță pentru interacțiune; poți face testul fără fereastră descris mai jos.
+### Fereastra și controalele ei
 
-- Tk creează fereastra.
-    - Label afișează text, Entry primește o singură linie, Button declanșează o acțiune.
-    - Primul argument la aceste controale este părintele, adică obiectul în care sunt așezate. pack așază controalele unul după altul; fără o metodă de așezare, controlul nu devine vizibil. mainloop așteaptă evenimente.
-    - După lansare lucrezi în fereastră, nu tastezi intrările în terminal; terminalul își recapătă comanda după ce închizi fereastra.
+O **interfață grafică (GUI)** este partea programului cu care lucrezi prin ferestre și butoane. Tkinter este modulul Python care te ajută să le creezi.
 
-- command=actualizeaza transmite funcția însăși, fără paranteze: Tk o apelează ulterior.
-    - Funcția citește caseta prin get și schimbă eticheta prin config(text=...).
-    - Ea citește obiectele create la nivelul fișierului, dar nu reasignează acele nume. strip() taie spațiile de la capetele textului. import sys permite citirea argumentelor de terminal din sys.argv; in verifică dacă un element apare într-o colecție.
-    - Folosim --test ca să rulezi numai calculul, fără import tkinter și fără fereastră.
+Ai nevoie de un desktop pe care poți vedea ferestrele, nu doar de un terminal. Fă proba Tkinter din [Pregătirea mediului](../../ghid/pregatire-mediu/README.md) înainte de lecție.
 
-- În `import tkinter as tk`, cuvântul `as` dă modulului un nume mai scurt.
-    - `tk.Label(...)` înseamnă că iei clasa `Label` din acel modul.
-    - Pentru calculul fără fereastră nu ai nevoie de Tcl/Tk.
+- `tkinter.Tk()` creează fereastra. `fereastra.title("Salut")` îi pune un titlu.
+- `tkinter.Label(fereastra, text="Numele tau:")` creează un text vizibil, numit **etichetă**.
+- `tkinter.Entry(fereastra)` creează o casetă în care tastezi pe un singur rând.
+- `tkinter.Button(...)` creează un buton pe care îl poți apăsa.
+- Fereastra este **părintele**: obiectul în care așezi controalele.
+- `caseta.pack()` așază caseta în fereastră. Folosești `.pack()` și pentru celelalte controale, în ordinea în care vrei să apară.
+
+### Ce se întâmplă la apăsare
+
+- `command=actualizeaza` îi spune butonului ce funcție să apeleze mai târziu. O astfel de funcție se numește **callback**.
+- E ca atunci când lași numărul de telefon la recepție. Te sună când se eliberează locul, nu când lași numărul.
+- Lasă numele funcției fără paranteze. `actualizeaza()` ar încerca să o ruleze imediat.
+- `caseta.get()` citește textul scris în casetă în acel moment.
+- `rezultat.config(text=nume)` schimbă textul etichetei.
+- `fereastra.mainloop()` ține fereastra deschisă și așteaptă acțiuni, cum ar fi apăsările.
 
 ## Exemplu ghidat
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20Exemplu%20ghidat&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exemplu%20ghidat%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23exemplu-ghidat%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Pornește în mod normal, scrie Mara în casetă și apasă „Afiseaza”. Eticheta devine „Salut, Mara!”. Șterge numele și apasă iar: eticheta devine „Scrie un nume”. Închide fereastra din butonul de închidere al sistemului. Modul --test verifică doar textele returnate de funcție, nu așezarea, evenimentele, culorile sau compatibilitatea ferestrei.
-
-Salvează codul ca [`14_salut.py`](exemple/14_salut.py) (vezi cap. 1).
+Salvează codul ca [`14_salut.py`](exemple/14_salut.py).
 
 ```python
-import sys
+import tkinter
 
-def mesaj(nume):
-    nume = nume.strip()
+
+def actualizeaza():
+    nume = caseta.get()
     if nume == "":
-        return "Scrie un nume"
-    return "Salut, " + nume + "!"
+        rezultat.config(text="Scrie un nume")
+    else:
+        rezultat.config(text="Salut, " + nume + "!")
 
-if "--test" in sys.argv:
-    print(mesaj(" Mara "))
-    print(mesaj("   "))
-else:
-    import tkinter as tk
 
-    def actualizeaza():
-        rezultat.config(text=mesaj(caseta.get()))
-
-    fereastra = tk.Tk()
-    fereastra.title("Salut")
-    tk.Label(fereastra, text="Numele tau:").pack()
-    caseta = tk.Entry(fereastra)
-    caseta.pack()
-    tk.Button(fereastra, text="Afiseaza", command=actualizeaza).pack()
-    rezultat = tk.Label(fereastra, text="Astept numele")
-    rezultat.pack()
-    fereastra.mainloop()
+fereastra = tkinter.Tk()
+fereastra.title("Salut")
+tkinter.Label(fereastra, text="Numele tau:").pack()
+caseta = tkinter.Entry(fereastra)
+caseta.pack()
+tkinter.Button(fereastra, text="Afiseaza", command=actualizeaza).pack()
+rezultat = tkinter.Label(fereastra, text="Astept numele")
+rezultat.pack()
+fereastra.mainloop()
 ```
 
-macOS/Linux: `python3 14_salut.py`. Windows: `py -3 14_salut.py` (sau `python 14_salut.py` dacă așa ai pornit Python în cap. 1).
+1. În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
+2. Rulează `python3 14_salut.py` pe macOS/Linux sau `py -3 14_salut.py` pe Windows.
+3. Mută-te în fereastra `Salut`. Scrie `Mara` în casetă, nu în terminal.
+4. Apasă `Afiseaza`. Eticheta trece de la `Astept numele` la `Salut, Mara!`.
+5. Golește caseta și apasă din nou. Eticheta devine `Scrie un nume`.
+6. Închide fereastra ca să revii la comenzi în terminal.
 
-**Probă 1** — test fără fereastră: macOS/Linux: `python3 14_salut.py --test`. Windows: `py -3 14_salut.py --test` (sau `python 14_salut.py --test` dacă așa ai pornit Python în cap. 1).
-
-Nu tastezi date în terminal după pornire.
-
-Rezultat în terminal:
-
-```text
-Salut, Mara!
-Scrie un nume
-```
+Dacă nu ai acces la o fereastră, urmărește codul pe hârtie. Notează rezultatul ca predicție, nu ca test rulat.
 
 ## Exerciții
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20Exerci%C8%9Bii&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exerci%C8%9Bii%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23exerci%25C8%259Bii%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-1. Prezice cum se schimbă eticheta dacă apeși de două ori, întâi cu „ Ioana ” în casetă, apoi după ce o golești. Control: la lansare eticheta este „Astept numele”; editarea singură încă nu schimbă eticheta. Fără GUI, schimbă datele din ramura --test. Indiciu: caseta este citită în funcția butonului.
-2. Depanează: imaginează-ți că linia rezultat.pack() lipsește. Ce control nu apare? Restaurează linia și verifică prin lansare; textul rezultat trebuie să fie vizibil înainte și după click. Fără GUI, marchează drept predicție. Indiciu: a construi un obiect nu înseamnă a-l așeza.
-3. Adaptează fereastra într-un mesaj de bun venit la club. Teste pentru noua funcție: " Ana " → „Bun venit, Ana!”; "" → „Completeaza numele”. Folosește --test, apoi testează clickul dacă ai sesiune grafică. Indiciu: păstrează funcția separată de controale.
+Lucrează în copii ale fișierului. După o modificare, închide fereastra veche înainte să rulezi din nou.
+
+1. Scrie `Ioana` în casetă. Prezice ce vezi înainte și după apăsare.
+   - **Control:** Simpla tastare nu schimbă eticheta.
+   - **Indiciu:** Când este apelată `actualizeaza()`?
+
+2. Scoate linia `rezultat.pack()` și prezice ce lipsește. Rulează, apoi pune linia la loc.
+   - **Test:** După reparație, eticheta se vede atât înainte, cât și după apăsare.
+   - **Indiciu:** Crearea și așezarea unui control sunt pași diferiți.
 
 ## Verificare proprie
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Ce poți confirma fără fereastră și ce nu? Poți explica diferența dintre command=actualizeaza și a scrie un apel cu paranteze?
+Arată linia în care se citește caseta. Explică de ce tastarea și apăsarea nu au același efect.
+
+## Pentru curioși (opțional)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2014%3A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2014%20%E2%80%94%20Tkinter%3A%20fereastr%C4%83%2C%20etichet%C4%83%2C%20buton%20%C8%99i%20caset%C4%83%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F14-tkinter-fereastra-eticheta-buton-si-caseta%2FREADME.md%23pentru-curio%25C8%2599i-op%25C8%259Bional%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Această secțiune nu intră în timpul orei și nu se evaluează. Resursele externe sunt în engleză.
+
+- [Tkinter în documentația Python](https://docs.python.org/3/library/tkinter.html): caută cum sunt create și așezate controalele.
+- [Ferestre cu Real Python](https://realpython.com/python-gui-tkinter/): vezi alte exemple de butoane și funcții apelate la apăsare.
+- Încearcă separat `nume = caseta.get().strip()`. Metoda `.strip()` taie spațiile de la margini. Verifică dacă ` Mara ` și `Mara` duc acum la același mesaj.
+
+### Provocare: bun venit la club
+
+Adaptează mesajul pentru primirea unui membru în club.
+
+- **Teste:** `Ana` → `Bun venit, Ana!`; casetă goală → `Completeaza numele`.
+- **Indiciu:** Caută textele trimise către `rezultat.config(...)`.
+
+Pentru alte lecturi și pentru glosarul român–englez, vezi [Resurse suplimentare](../../ghid/resurse/README.md).
 
 ---
 
