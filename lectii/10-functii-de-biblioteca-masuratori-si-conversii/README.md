@@ -8,7 +8,7 @@
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Alegi operația potrivită dintre radical, valoare absolută, parte întreagă, rotunjire și conversie. Reia apelul din cap. 9.
+În lecția 09 ai scris o funcție proprie. Acum alegi funcții gata făcute ca să convertești măsurători, să calculezi distanțe și să rotunjești rezultate. Nu trebuie să rescrii operațiile matematice de fiecare dată.
 
 **În planificare:** Subprograme. **Competențele unității:** 1.5, 2.5, 3.5, 4.5, 5.5, 6.5.
 
@@ -16,53 +16,53 @@ Alegi operația potrivită dintre radical, valoare absolută, parte întreagă, 
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-- Funcțiile int, float, str, abs și round sunt disponibile fără import. float("2.5") convertește textul la un număr cu zecimale, iar str(25) face textul "25".
-    - Conversia cere format valid: float("2,5") produce ValueError. int(3.9) taie fracția spre zero; int(-3.9) este -3.
-    - Pentru partea întreagă matematică (cel mai mare întreg ≤ x) folosești math.floor: pentru -3.9 dă -4. abs(x) dă distanța față de zero.
+### Transformi textul și formezi o etichetă
 
-- import math îți pune la dispoziție modulul math din biblioteca standard. math.sqrt(x) calculează rădăcina pătrată pentru x ≥ 0 (x < 0 produce ValueError). round(x, 2) rotunjește o valoare la două zecimale, fără să promită afișarea zerourilor finale.
-    - Pentru valori exact la mijloc, round alege vecinul par (de exemplu round(2.5) = 2 și round(3.5) = 4); multe fracții zecimale nu se reprezintă exact.
-    - Nu folosi round ca înlocuitor pentru floor.
+- `float("2.5")` transformă textul într-un număr cu zecimale. În cod și în acest text numeric, scrie punct, nu virgulă. `int()` din lecția 02 lucrează cu întregi.
+- `str(7)` face textul `"7"`. `"Proba " + str(7)` lipește cele două texte. Lipirea se numește **concatenare** și nu adaugă spații de la sine.
 
-- Text + text lipește textele fără spațiu automat; număr + număr adună.
-    - Un text și un număr nu se adună direct.
-    - Când vrei un text precum "Proba 7", convertești 7 cu str sau tipărești separat prin virgulă la print.
+### Calculezi o distanță
+
+`abs()` dă distanța față de `0` pe axa numerelor. Ca la o riglă pornită din mijloc, te interesează câți centimetri te-ai îndepărtat, nu direcția. `abs(-2.5)` dă `2.5`.
+
+- Un **modul** grupează cod refolosibil. E ca un sertar din biblioteca Python, unde găsești unelte pentru același tip de problemă.
+- `import math` îți deschide accesul la modulul `math`. În `math.sqrt(9)`, punctul ia funcția `sqrt` din acel modul. Rezultatul este `3.0`.
+- `math.sqrt()` calculează rădăcina pătrată a unui număr nenegativ. `3` este rădăcina lui `9`, fiindcă `3 * 3` dă `9`.
+
+### Rotunjești la final
+
+`round(1.414, 2)` dă `1.41`. Al doilea argument cere câte zecimale să păstrezi la rotunjire. Afișarea nu completează automat zerourile de la final: poți vedea `6.5`, nu `6.50`.
 
 ## Exemplu ghidat
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20Exemplu%20ghidat&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exemplu%20ghidat%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23exemplu-ghidat%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Un punct este deplasat cu −2.5 cm pe orizontală și cu 6 cm pe verticală. Datele sunt deja în cod. Într-un triunghi dreptunghic, distanța este radicalul sumei pătratelor deplasărilor. Funcțiile din exemplu produc rezultate diferite pe aceeași valoare negativă.
+Un punct se deplasează cu `-2.5` cm pe orizontală și cu `6` cm pe verticală. Într-un triunghi dreptunghic, distanța directă este rădăcina sumei pătratelor celor două deplasări.
 
-Salvează codul ca [`10_masurare.py`](exemple/10_masurare.py) (vezi cap. 1).
+Salvează codul ca [`10_masurare.py`](exemple/10_masurare.py). Mai întâi obții `lungime`, apoi o rotunjești pentru afișare. `abs(dx)` arată separat mărimea deplasării orizontale, fără semn.
 
 ```python
 import math
 
 dx = float("-2.5")
 dy = 6
-lungime = math.sqrt(dx ** 2 + dy ** 2)
+lungime = math.sqrt(dx * dx + dy * dy)
 eticheta = "Proba " + str(7)
 print(eticheta)
 print("Abatere:", abs(dx))
-print("Spre zero:", int(dx))
-print("In jos:", math.floor(dx))
 print("Distanta:", round(lungime, 2))
 ```
 
-macOS/Linux: `python3 10_masurare.py`. Windows: `py -3 10_masurare.py` (sau `python 10_masurare.py` dacă așa ai pornit Python în cap. 1).
+- **macOS/Linux:** `python3 10_masurare.py`
+- **Windows:** `py -3 10_masurare.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 10_masurare.py`.
 
-**Probă 1**
-
-Nu tastezi date în terminal după pornire.
+**Probă 1** — nu tastezi date după ce pornești programul.
 
 Rezultat în terminal:
 
 ```text
 Proba 7
 Abatere: 2.5
-Spre zero: -2
-In jos: -3
 Distanta: 6.5
 ```
 
@@ -70,15 +70,46 @@ Distanta: 6.5
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20Exerci%C8%9Bii&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exerci%C8%9Bii%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23exerci%25C8%259Bii%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-1. Prezice abs, int și math.floor pentru -1.2 și +1.2 (în cod scrie 1.2 pentru valoarea pozitivă). Verifică prin rulare; control suplimentar: la -2.0, int și floor trebuie să coincidă. Indiciu: „în jos” nu înseamnă „spre zero”.
-2. Modifică datele la dx = 1 și dy = 1. Test: distanța rotunjită la două zecimale e 1.41; la o zecimală e 1.4. Indiciu: rotunjește după calcul, nu înainte.
-3. Scrie un program care convertește o temperatură dată ca text valid, calculează abaterea absolută față de 20 °C și afișează abaterea cu round la o zecimală. Teste: "17.25" → 2.8; "20" → 0.0; "21.5" → 1.5. Indiciu: gândește ordinea conversie → diferență → modul → rotunjire.
+### 1. Prezice abaterea fără semn
+
+Pe o axă, marchează `-1.2` și `1.2`. Prezice ce întoarce `abs()` pentru fiecare. Confirmă prin rulare.
+
+- **Control:** Pentru `0`, abaterea este `0`.
+- **Indiciu:** Numără distanța până la zero, fără să păstrezi semnul.
+
+### 2. Schimbă precizia rezultatului
+
+Într-o copie, pune `dx = 1` și `dy = 1`. Rulează întâi cu două zecimale, apoi cu una.
+
+- **Teste:** Distanța afișată trebuie să fie `1.41`, respectiv `1.4`.
+- **Indiciu:** Schimbă precizia la afișare, nu valorile înainte de calcul.
+
+### 3. Verifică abaterea de temperatură
+
+Scrie un program pentru o temperatură dată ca text valid. Calculează distanța față de `20` °C și afișeaz-o rotunjită la o zecimală. Operatorul `-` scade.
+
+- **Teste:** `"17.24"` → `2.8`; `"20"` → `0.0`; `"21.5"` → `1.5`.
+- **Indiciu:** Convertește, scade, elimină semnul, apoi rotunjește.
 
 ## Verificare proprie
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Explică de ce -2.5 trecut prin int și prin math.floor produce întregi diferiți. Dacă răspunsul nu e clar, desenează axa numerelor lângă −3 și −2.
+Poți explica de ce `"7"` se poate lipi de `"Proba "`, dar `7` trebuie convertit mai întâi? Ce folosești dacă te interesează distanța față de zero?
+
+## Pentru curioși (opțional)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2010%3A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2010%20%E2%80%94%20Func%C8%9Bii%20de%20bibliotec%C4%83%3A%20m%C4%83sur%C4%83tori%20%C8%99i%20conversii%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F10-functii-de-biblioteca-masuratori-si-conversii%2FREADME.md%23pentru-curio%25C8%2599i-op%25C8%259Bional%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Opțional, în afara orei. Nu se evaluează. Resursele de mai jos sunt în engleză.
+
+- [Funcții disponibile fără `import` — Real Python](https://realpython.com/python-built-in-functions/): compară `int()`, `float()`, `str()` și `round()`.
+- [Reprezentarea aproximativă a zecimalelor](https://docs.python.org/3/tutorial/floatingpoint.html): vezi de ce unele calcule nu sunt exacte.
+- [Funcțiile matematice din `math`](https://docs.python.org/3/library/math.html): găsești aici și `math.floor()`.
+
+Imaginează-ți un lift între nivelurile `-3` și `-2`. La `-2.5`, `int(-2.5)` taie fracția spre zero și dă `-2`, dar `math.floor(-2.5)` alege nivelul de jos, `-3`. `round()` face altceva: la o egalitate exactă, `round(2.5)` dă `2`, iar `round(3.5)` dă `4`.
+
+`ValueError` arată că operația nu acceptă valoarea primită. Încearcă separat `float("2,5")` sau `math.sqrt(-1)` și citește ultima linie a erorii.
 
 ---
 

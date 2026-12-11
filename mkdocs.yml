@@ -48,6 +48,16 @@
       "Cuprins": "README.md"
     },
     {
+      "Început": [
+        {
+          "De ce Python?": "ghid/de-ce-python/README.md"
+        },
+        {
+          "Pregătirea mediului": "ghid/pregatire-mediu/README.md"
+        }
+      ]
+    },
+    {
       "Principii de elaborare a unui program": [
         {
           "01. Primul tău program Python": "lectii/01-primul-tau-program-python/README.md"
@@ -190,6 +200,13 @@
         },
         {
           "34. Consolidare: proiect în echipă și predarea testelor": "lectii/34-consolidare-proiect-in-echipa-si-predarea-testelor/README.md"
+        }
+      ]
+    },
+    {
+      "Mai departe": [
+        {
+          "Resurse suplimentare": "ghid/resurse/README.md"
         }
       ]
     }

@@ -2,18 +2,17 @@ text = input()
 if len(text) <= 3 and text.isascii() and text.isdecimal():
     n = int(text)
     if n > 0:
-        for d in range(1, n + 1):
-            if n % d == 0:
-                print("Divizor:", d)
-        rest = n
+        for candidat in range(1, n + 1):
+            if n % candidat == 0:
+                print("Divizor:", candidat)
+        ramas = n
         d = 2
-        while d * d <= rest:
-            while rest % d == 0:
+        while ramas > 1:
+            if ramas % d == 0:
                 print("Factor:", d)
-                rest = rest // d
-            d = d + 1
-        if rest > 1:
-            print("Factor:", rest)
+                ramas = ramas // d
+            else:
+                d = d + 1
     else:
         print("Intrare nevalida")
 else:
