@@ -36,6 +36,7 @@ def site():
     shutil.copy2(ROOT / 'README.md', stage / 'README.md')
     shutil.copy2(ROOT / 'EXPORT.md', stage / 'EXPORT.md')
     shutil.copytree(ROOT / 'lectii', stage / 'lectii', dirs_exist_ok=True)
+    shutil.copytree(ROOT / 'ghid', stage / 'ghid', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'assets', stage / 'assets', dirs_exist_ok=True)
     shutil.rmtree(DIST / 'site', ignore_errors=True)
     zensical = Path(sys.executable).with_name('zensical')

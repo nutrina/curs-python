@@ -14,6 +14,12 @@ Nu ai nevoie să fi programat înainte. Începe cu capitolul 01: îți pregăte�
 
 Capitolele păstrează săptămânile din tabelul „Planificare calendaristică”, Informatică, clasa a IX-a, Științe ale naturii, 2026–2027, care indică programa aprobată prin O.M. nr. 3.716/2026. La fiecare capitol găsești unitatea și codurile competențelor asociate ei în planificare. S7 („Școala altfel”) și S29 („Școala verde”) nu au capitole de informatică aici. S35 și S36 rămân ore de consolidare.
 
+## Înainte să începi
+
+- [De ce Python?](ghid/de-ce-python/README.md)
+- [Pregătirea mediului de lucru](ghid/pregatire-mediu/README.md)
+- După curs: [Resurse suplimentare și mini-glosar român–englez](ghid/resurse/README.md)
+
 ## Cuprins
 
 - [01. Primul tău program Python](lectii/01-primul-tau-program-python/README.md) — S1
@@ -53,7 +59,7 @@ Capitolele păstrează săptămânile din tabelul „Planificare calendaristică
 
 ## Feedback
 
-Folosește **💬 Lasă feedback** de lângă oricare dintre cele cinci secțiuni ale unei lecții. Se deschide un formular GitHub Issue cu lecția, secțiunea și sursa completate. Scrie observația și trimite-o din contul tău GitHub. **Issues sunt publice în acest repository**; nu include nume de elevi, date personale sau documente private.
+Folosește **💬 Lasă feedback** de lângă oricare dintre cele șase secțiuni ale unei lecții. Se deschide un formular GitHub Issue cu lecția, secțiunea și sursa completate. Scrie observația și trimite-o din contul tău GitHub. **Issues sunt publice în acest repository**; nu include nume de elevi, date personale sau documente private.
 
 ## Text scris de tine: blocuri protejate
 

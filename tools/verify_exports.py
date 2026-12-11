@@ -10,7 +10,7 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPORTS = ROOT / 'exports'
-SECTIONS = ('Ținta orei', 'Concepte și pași', 'Exemplu ghidat', 'Exerciții', 'Verificare proprie')
+SECTIONS = ('Ținta orei', 'Concepte și pași', 'Exemplu ghidat', 'Exerciții', 'Verificare proprie', 'Pentru curioși (opțional)')
 FEEDBACK = re.compile(r'^\[💬 Lasă feedback\]\((.+)\)$', re.M)
 CHAPTER = re.compile(r'^# Lecția (\d{2}) — ', re.M)
 
@@ -37,7 +37,8 @@ def main():
 
     merged = (EXPORTS / 'Curs_Python_IX.md').read_text(encoding='utf-8')
     assert CHAPTER.findall(merged) == [f'{n:02}' for n in range(1, 35)]
-    assert len(FEEDBACK.findall(merged)) == 170
+    guides = sum(len(FEEDBACK.findall(p.read_text(encoding='utf-8'))) for p in ROOT.glob('ghid/*/README.md'))
+    assert len(FEEDBACK.findall(merged)) == 34 * len(SECTIONS) + guides
     with ZipFile(EXPORTS / 'Curs_Python_IX.docx') as docx:
         assert docx.testzip() is None
         root = ET.fromstring(docx.read('word/document.xml'))
@@ -47,10 +48,11 @@ def main():
         assert [x.split()[1] for x in heads if x.startswith('Lecția ')] == [f'{n:02}' for n in range(1, 35)]
     pdf = PdfReader(EXPORTS / 'Curs_Python_IX.pdf')
     assert 'Cuprins' in '\n'.join(p.extract_text() for p in pdf.pages[:4])
-    assert 'Lecția 34' in '\n'.join(p.extract_text() for p in pdf.pages[-6:])
+    alltext = '\n'.join(p.extract_text() for p in pdf.pages)
+    assert 'Lecția 34' in alltext and 'De ce Python' in alltext and 'Resurse suplimentare' in alltext
     links = [a.get_object() for page in pdf.pages[:4] for a in page.get('/Annots', [])]
     assert sum('/Dest' in a for a in links) >= 34
-    print(f'34 capitole în toate formatele; 170 linkuri feedback; PDF {len(pdf.pages)} pagini și cel puțin 34 destinații în cuprins.')
+    print(f'34 capitole în toate formatele; {34 * len(SECTIONS)} linkuri feedback în lecții; PDF {len(pdf.pages)} pagini și cel puțin 34 destinații în cuprins.')
 
 
 if __name__ == '__main__':
