@@ -63,12 +63,13 @@ def site():
 
 def intro_text():
     intro = (ROOT / 'README.md').read_text(encoding='utf-8').split('\n## Cuprins', 1)[0]
+    intro = re.sub(r'\n## Încearcă acum\n.*?(?=\n## )', '\n', intro, flags=re.S)
     return re.sub(r'<!-- DOWNLOADS:BEGIN -->.*?<!-- DOWNLOADS:END -->\n*', '', intro, flags=re.S).strip()
 
 
 def lesson_text(lesson, *, keep_feedback=False, online_files=False):
     content = lesson.read_text(encoding='utf-8')
-    content = re.sub(r'^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$', '', content, flags=re.M)
+    content = re.sub(r'^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$|^<!-- sandbox -->\n', '', content, flags=re.M)
     if not keep_feedback:
         content = re.sub(r'^\[💬 Lasă feedback\].*$', '', content, flags=re.M)
     if online_files:
