@@ -6,6 +6,7 @@ Nu ai nevoie să fi programat înainte. Începe cu capitolul 01: îți pregăte�
 
 Capitolele păstrează săptămânile din tabelul „Planificare calendaristică”, Informatică, clasa a IX-a, Științe ale naturii, 2026–2027, care indică programa aprobată prin O.M. nr. 3.716/2026. La fiecare capitol găsești unitatea și codurile competențelor asociate ei în planificare. S7 („Școala altfel”) și S29 („Școala verde”) nu au capitole de informatică aici. S35 și S36 rămân ore de consolidare.
 
+
 ## Înainte să începi
 
 - [De ce Python?](ghid/de-ce-python/README.md)
@@ -257,6 +258,33 @@ Salut!
 
 Dacă vezi salutul, poți trece la [lecția 01](../../lectii/01-primul-tau-program-python/README.md). Dacă apare o eroare, caută mesajul la pasul 6.
 
+## 8. Rulare în browser (rezervă)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Preg%C4%83tirea%20mediului%20de%20lucru%3A%208.%20Rulare%20%C3%AEn%20browser%20%28rezerv%C4%83%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%20Preg%C4%83tirea%20mediului%20de%20lucru%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%208.%20Rulare%20%C3%AEn%20browser%20%28rezerv%C4%83%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Fghid%2Fpregatire-mediu%2FREADME.md%238-rulare-%25C3%25AEn-browser-rezerv%25C4%2583%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Pe site-ul cursului, multe lecții au sub exemplu un editor cu butonul **Run**. Codul rulează direct în browser, prin Pyodide.
+
+**Când folosești rularea în browser:**
+
+- vrei să încerci rapid o mică schimbare;
+- nu poți instala Python acum, de exemplu pe un calculator împrumutat sau pe telefon.
+
+**Când lucrezi local, pe calculatorul tău:**
+
+- la exerciții și teme;
+- la ferestre cu Tkinter (lecțiile 14–15);
+- la fișiere (lecțiile 16–18 și 33);
+- la proiecte.
+
+Instalarea și lucrul pe calculatorul tău fac parte din curs. Rularea în browser este doar o rezervă.
+
+**Ce trebuie să știi:**
+
+- La primul **Run** se descarcă aproximativ 6 MB. Durează câteva secunde, apoi browserul îi păstrează.
+- Ai nevoie de internet și de un browser recent (Chrome sau Firefox 112+, Safari 16.4+).
+- Dacă programul cere date cu `input()`, browserul deschide o fereastră mică. Scrii valoarea acolo și apeși **OK**.
+- Codul nu pleacă nicăieri: rulează doar în browserul tău. Nu ai nevoie de cont.
+
 # Lecția 01 — Primul tău program Python
 
 **Săptămâna din planificare:** S1
@@ -464,6 +492,7 @@ else:
     print("Intrare nevalida")
 ```
 
+
 - **macOS/Linux:** `python3 02_prag.py`
 - **Windows:** `py -3 02_prag.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 02_prag.py`.
 
@@ -592,6 +621,7 @@ else:
     print("Intrare nevalida")
 ```
 
+
 - **macOS/Linux:** `python3 03_lectura.py`
 - **Windows:** `py -3 03_lectura.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 03_lectura.py`.
 
@@ -660,6 +690,7 @@ Opțional, în afara orei. Nu se evaluează. Resursele de mai jos sunt în engle
 
 - [Bucle `for` — Real Python](https://realpython.com/python-for-loop/): vezi mai multe exemple cu o limită precizată prin `range()`.
 - [Module — Real Python](https://realpython.com/python-modules-packages/): vezi cum poți pune cod refolosibil într-un fișier separat.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 
 **Două strategii, în afara exemplului:** compară suma prin adunări repetate cu formula matematică `n * (n + 1) / 2`. Pentru `4` zile, ambele dau `10`. Bucla face `n` adunări; formula face trei operații aritmetice pentru orice `n`. În ambele păstrezi un număr fix de valori în acest model.
 
@@ -729,6 +760,7 @@ if len(text) <= 6 and text.isascii() and text.isdecimal():
 else:
     print("Intrare nevalida")
 ```
+
 
 - **macOS/Linux:** `python3 04_cifre.py`
 - **Windows:** `py -3 04_cifre.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 04_cifre.py`.
@@ -872,6 +904,7 @@ if len(text) <= 3 and text.isascii() and text.isdecimal():
 else:
     print("Intrare nevalida")
 ```
+
 
 - **macOS/Linux:** `python3 05_factori.py`
 - **Windows:** `py -3 05_factori.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 05_factori.py`.
@@ -1041,6 +1074,7 @@ else:
     print("Alege numere pozitive")
 ```
 
+
 - **macOS/Linux:** `python3 06_euclid.py`
 - **Windows:** `py -3 06_euclid.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 06_euclid.py`.
 
@@ -1158,6 +1192,7 @@ else:
     print("Cantitatile trebuie sa fie pozitive")
 ```
 
+
 - **macOS/Linux:** `python3 07_kituri.py`
 - **Windows:** `py -3 07_kituri.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 07_kituri.py`.
 
@@ -1258,6 +1293,7 @@ for d in range(1, n + 1):
         contor = contor + 1
 print("Divizori pari:", contor)
 ```
+
 
 - **macOS/Linux:** `python3 08_antrenament.py`
 - **Windows:** `py -3 08_antrenament.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 08_antrenament.py`.
@@ -1371,6 +1407,7 @@ print("Seara:", seara)
 print("Total:", dimineata + seara)
 ```
 
+
 - **macOS/Linux:** `python3 09_portii.py`
 - **Windows:** `py -3 09_portii.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 09_portii.py`.
 
@@ -1423,6 +1460,7 @@ Opțional, în afara orei. Nu se evaluează. Resursele de mai jos sunt în engle
 
 - [Definirea funcțiilor — Real Python](https://realpython.com/defining-your-own-python-function/): vezi alte exemple cu valori întoarse.
 - [Unde sunt accesibile numele](https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces): aprofundează diferența dintre numele locale și cele globale.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 
 Într-o copie, încearcă să schimbi `return total` în `print(total)`. Funcția afișează suma, dar fără `return` explicit întoarce `None`: nu ai un rezultat numeric de adunat.
 
@@ -1480,6 +1518,7 @@ print(eticheta)
 print("Abatere:", abs(dx))
 print("Distanta:", round(lungime, 2))
 ```
+
 
 - **macOS/Linux:** `python3 10_masurare.py`
 - **Windows:** `py -3 10_masurare.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 10_masurare.py`.
@@ -1598,6 +1637,7 @@ print("Extreme:", min(masuratori), max(masuratori))
 print(sumar([]))
 ```
 
+
 - **macOS/Linux:** `python3 11_sumar.py`
 - **Windows:** `py -3 11_sumar.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 11_sumar.py`.
 
@@ -1706,6 +1746,7 @@ print("A doua:", a_doua.isoformat())
 print("Aceeasi luna:", prima.month == a_doua.month)
 print("Ziua saptamanii:", prima.weekday())
 ```
+
 
 - **macOS/Linux:** `python3 12_calendar.py`
 - **Windows:** `py -3 12_calendar.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 12_calendar.py`.
@@ -1816,6 +1857,7 @@ print("Start:", start.isoformat())
 print("Urmatoarea:", urmatoarea.isoformat())
 print("Pauza:", interval.days)
 ```
+
 
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 13_vizite.py` pe macOS/Linux sau `py -3 13_vizite.py` pe Windows.
@@ -2509,6 +2551,7 @@ for i in range(0, len(frunze)):
         print("Zi cu cel putin 4:", i + 1)
 ```
 
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 19_frunze.py` pe macOS/Linux sau `py -3 19_frunze.py` pe Windows.
 
@@ -2612,6 +2655,7 @@ else:
     print("Total:", total)
     print("Maxim:", maxim)
 ```
+
 
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 20_flux.py` pe macOS/Linux sau `py -3 20_flux.py` pe Windows.
@@ -2745,6 +2789,7 @@ for k in range(0, len(frecvente)):
 print("Respinse:", respinse)
 ```
 
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 21_culori.py` pe macOS/Linux sau `py -3 21_culori.py` pe Windows.
 
@@ -2854,6 +2899,7 @@ print("Lipseste 4:", 4 not in impreuna)
 print("Program repetat:", luni * 2)
 print("Identice:", luni == marti)
 ```
+
 
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 22_operatori.py` pe macOS/Linux sau `py -3 22_operatori.py` pe Windows.
@@ -2965,6 +3011,7 @@ print("Scos:", scos)
 print("Ramas:", coduri)
 ```
 
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 23_coada.py` pe macOS/Linux sau `py -3 23_coada.py` pe Windows.
 
@@ -3074,6 +3121,7 @@ print("Crescator:", ordonate)
 ordonate.remove(7)
 print("Fara primul 7:", ordonate)
 ```
+
 
 macOS/Linux: `python3 24_copie.py`. Windows: `py -3 24_copie.py`.
 Dacă în ghid ai folosit `python`, rulează `python 24_copie.py`.
@@ -3188,6 +3236,7 @@ print("In ordine:", sorted(curat))
 print("Aparitii 18:", curat.count(18))
 ```
 
+
 macOS/Linux: `python3 25_curatare.py`. Windows: `py -3 25_curatare.py`.
 Dacă în ghid ai folosit `python`, rulează `python 25_curatare.py`.
 
@@ -3299,6 +3348,7 @@ for x in range(1, limita + 1):
         marcaje.append(x)
 print("Marcaje:", marcaje)
 ```
+
 
 macOS/Linux: `python3 26_marcaje.py`. Windows: `py -3 26_marcaje.py`.
 Dacă în ghid ai folosit `python`, rulează `python 26_marcaje.py`.
@@ -3413,6 +3463,7 @@ for i in range(0, 5):
 print("Metri:", observatii)
 ```
 
+
 macOS/Linux: `python3 27_cadere.py`. Windows: `py -3 27_cadere.py`.
 Dacă în ghid ai folosit `python`, rulează `python 27_cadere.py`.
 
@@ -3525,6 +3576,7 @@ while len(termeni) < n:
     b = urmator
 print("Termeni:", termeni)
 ```
+
 
 macOS/Linux: `python3 28_recurenta.py`. Windows: `py -3 28_recurenta.py`.
 Dacă în ghid ai folosit `python`, rulează `python 28_recurenta.py`.
@@ -3646,6 +3698,7 @@ for i in range(0, len(a) - 1):
 print("Sortata:", a)
 ```
 
+
 macOS/Linux: `python3 29_selectie.py`. Windows: `py -3 29_selectie.py`.
 Dacă în ghid ai folosit `python`, rulează `python 29_selectie.py`.
 
@@ -3698,6 +3751,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 
 - [Sortarea din Python (documentația Python, în engleză)](https://docs.python.org/3/howto/sorting.html) — compară metoda scrisă de tine cu `sorted()`.
 - [Sortarea unei liste (Real Python, în engleză)](https://realpython.com/python-sort/) — compară `sorted()` cu metoda `.sort()`.
+- [Python Tutor (în engleză)](https://pythontutor.com/python-compiler.html#mode=edit) — lipește exemplul și apasă **Visualize Execution**, apoi **Next**. Vezi pas cu pas cum se schimbă fiecare variabilă. Nu lipi date personale: codul ajunge pe serverul lor.
 - Numără comparațiile pentru `n` cărți: întâi `n - 1`, apoi `n - 2`, până la `1`. Suma este `n * (n - 1) / 2`, chiar dacă lista era ordonată. Costul este notat `O(n²)`.
 - Schimbul cere o singură valoare salvată. Copia care protejează originalul cere însă loc pentru alte `n` valori.
 
@@ -3775,6 +3829,7 @@ if valide:
 else:
     print("Scor in afara intervalului")
 ```
+
 
 macOS/Linux: `python3 30_frecvente.py`. Windows: `py -3 30_frecvente.py`.
 Dacă în ghid ai folosit `python`, rulează `python 30_frecvente.py`.
@@ -3927,6 +3982,7 @@ print("Selectie:", selectie(date) == referinta)
 print("Numarare:", prin_numarare(date) == referinta)
 ```
 
+
 macOS/Linux: `python3 31_teste_sortare.py`. Windows: `py -3 31_teste_sortare.py`.
 Dacă în ghid ai folosit `python`, rulează `python 31_teste_sortare.py`.
 
@@ -4041,6 +4097,7 @@ print(in_ordine([0, 2, 2, 5]))
 print(in_ordine([2, 1, 4]))
 print(in_ordine([]))
 ```
+
 
 macOS/Linux: `python3 32_ordine.py`. Windows: `py -3 32_ordine.py`.
 Dacă în ghid ai folosit `python`, rulează `python 32_ordine.py`.
@@ -4245,6 +4302,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 - [Primele lecții de Python pentru analiza datelor (Software Carpentry, în engleză)](https://swcarpentry.github.io/python-novice-inflammation/) — vezi cum se încarcă și se rezumă date experimentale.
 - [Primii pași cu NumPy (documentația NumPy, în engleză)](https://numpy.org/doc/stable/user/absolute_beginners.html) — vezi cum poți calcula pe mai multe măsurători.
 - [Un tur al bibliotecii NumPy (Real Python, în engleză)](https://realpython.com/numpy-tutorial/) — explorează câteva moduri de a lucra cu date numerice.
+- [Google Colab (în engleză)](https://colab.research.google.com/) — un caiet Python online, bun pentru proiecte cu date, NumPy, pandas și grafice. Cere un cont Google; folosește contul școlii, dacă ai unul.
 - Scrie contoarele într-un fișier nou, de exemplu `raport33.txt`, folosind lecția 17. Sau compară `sorted(date)` cu selecția din lecția 29.
 
 [Mai multe resurse și glosar român–englez](../../ghid/resurse/README.md).
@@ -4327,6 +4385,7 @@ print("Ordonate:", ordoneaza_coduri(date))
 print("Pentru zero:", ordoneaza_coduri(genereaza(0)))
 ```
 
+
 macOS/Linux: `python3 34_proiect.py`. Windows: `py -3 34_proiect.py`.
 Dacă în ghid ai folosit `python`, rulează `python 34_proiect.py`.
 
@@ -4379,6 +4438,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 - [Explorarea datelor cu pandas (Real Python, în engleză)](https://realpython.com/pandas-python-explore-dataset/) — vezi cum poți organiza datele în tabele.
 - [Grafice cu Matplotlib (Real Python, în engleză)](https://realpython.com/python-matplotlib-guide/) — explorează cum se construiește un grafic.
 - [Grafice cu Matplotlib (documentația Matplotlib, în engleză)](https://matplotlib.org/stable/tutorials/pyplot.html) — vezi cum poți desena un grafic dintr-o listă.
+- [Google Colab (în engleză)](https://colab.research.google.com/) — un caiet Python online, bun pentru proiecte cu date, NumPy, pandas și grafice. Cere un cont Google; folosește contul școlii, dacă ai unul.
 
 **Proiect opțional: compară două rulări.** Revino la regula inițială. Afișează, pentru fiecare cod, perechea numerelor de apariții din cele două rulări.
 
@@ -4474,6 +4534,15 @@ Articolele și cursurile sunt în engleză. Caută mai întâi termenul în mini
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — citește gratuit cartea online și alege o sarcină practică.
 - [CS50’s Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/) — încearcă un curs mai solicitant, cu exerciții de testare și depanare.
 - [The Python Tutorial](https://docs.python.org/3/tutorial/) — consultă documentația oficială după primele lecții, când vrei să verifici o regulă.
+
+## Unelte online (opționale)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Resurse%20suplimentare%3A%20Unelte%20online%20%28op%C8%9Bionale%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%20Resurse%20suplimentare%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Unelte%20online%20%28op%C8%9Bionale%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Fghid%2Fresurse%2FREADME.md%23unelte-online-op%25C8%259Bionale%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Le folosești doar dacă vrei. Instalarea locală rămâne obligatorie.
+
+- [Python Tutor](https://pythontutor.com/python-compiler.html#mode=edit) — arată pas cu pas cum se execută codul și cum se schimbă variabilele. Util la bucle, funcții și sortări. Nu cere cont. Codul tău ajunge pe serverul lor, deci nu lipi date personale.
+- [Google Colab](https://colab.research.google.com/) — caiete Python online, cu NumPy, pandas și Matplotlib gata instalate. Potrivit pentru proiecte cu date, după curs. Cere un cont Google; un cont personal cere vârsta minimă de 16 ani, așa că folosește contul școlii, dacă există.
 
 ## Mini-glosar român–englez
 
