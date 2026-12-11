@@ -8,7 +8,7 @@
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20%C8%9Ainta%20orei&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20%C8%9Ainta%20orei%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23%25C8%259Binta-orei%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Prelucrezi un flux de măsurători și alegi ce informații păstrezi. Reia bucla din cap. 3 și parcurgerea secvențială din cap. 19.
+În lecția 19 ai parcurs valorile unei liste. Acum citești temperaturile una câte una, fără să le păstrezi pe toate. Poți afla suma și cea mai mare temperatură chiar dacă nu mai ai nevoie de fiecare măsurătoare.
 
 **În planificare:** Modelul conceptual liniar – listă. **Competențele unității:** 1.1, 2.1, 3.1, 4.1, 5.1, 6.1.
 
@@ -16,25 +16,25 @@ Prelucrezi un flux de măsurători și alegi ce informații păstrezi. Reia bucl
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20Concepte%20%C8%99i%20pa%C8%99i&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Concepte%20%C8%99i%20pa%C8%99i%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23concepte-%25C8%2599i-pa%25C8%2599i%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-- Dacă ai nevoie numai de sumă și maxim, nu trebuie să păstrezi toate datele.
-    - Un acumulator păstrează suma de până acum.
-    - Pentru maxim la valori care pot fi și negative, inițializează-l cu prima valoare citită, nu cu 0.
-    - Următoarele valori pot schimba maximul sau îl pot lăsa la fel.
-    - Aceasta este o parcurgere în O(n) timp și O(1) spațiu suplimentar în modelul în care un întreg ocupă o unitate.
-    - Dacă vrei să refolosești datele în altă ordine, o listă de n poziții consumă O(n) spațiu pentru stocare, dar permite acces ulterior.
+### Primește măsurătorile pe rând
 
-- În exemplu citim întâi numărul n între 0 și 20, apoi exact n întregi (acceptăm și minus), câte unul pe linie.
-    - Presupunem că intrarea respectă formatul; dacă vezi ValueError ai dat text neconvertibil, iar dacă programul așteaptă, probabil îi mai lipsește o linie.
-    - Pentru n = 0 nu citim alte linii și nu definim maximul.
-    - În for i in range(1, n), i numără câte poziții mai vizitezi; prima valoare a fost deja citită.
+- Un **flux de date** este o succesiune de valori pe care le primești una după alta. Aici îl simulezi tastând un număr pe fiecare rând.
+- Amintește-ți lecția 2: `input()` citește textul până la Enter. `int(input())` îl transformă într-un număr întreg.
+- Tastează întâi `n`, numărul de măsurători, între `0` și `20`. Apoi tastează exact `n` întregi, câte unul pe rând.
+- Aici nu verificăm formatul, ca să urmărim calculul. Dacă vezi `ValueError`, pornește din nou și tastează doar întregi.
+
+### Păstrează suma și maximul
+
+- Un **acumulator** păstrează o sumă care se schimbă la fiecare pas. Seamănă cu un contor de pași care adaugă la total pașii făcuți în fiecare tură.
+- `maxim` păstrează cea mai mare valoare văzută. Pornești de la `prima`, nu de la `0`: toate temperaturile pot fi negative.
+- Pentru `n == 0`, nu mai citești alte rânduri și nu există maxim.
+- `range(1, n)` repetă citirea pentru valorile rămase. Pentru `n = 3`, bucla trece de două ori: prima valoare a fost citită deja.
 
 ## Exemplu ghidat
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20Exemplu%20ghidat&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exemplu%20ghidat%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23exemplu-ghidat%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Simulezi un flux de temperaturi. După prima valoare, suma și maximul sunt ambele −4. La −2 maximul devine −2, la −9 rămâne −2; totalul se schimbă la fiecare pas. Consola nu afișează cereri: tastează pe rând fiecare linie din intrare.
-
-Salvează codul ca [`20_flux.py`](exemple/20_flux.py) (vezi cap. 1).
+Salvează codul ca [`20_flux.py`](exemple/20_flux.py).
 
 ```python
 n = int(input())
@@ -53,11 +53,12 @@ else:
     print("Maxim:", maxim)
 ```
 
-macOS/Linux: `python3 20_flux.py`. Windows: `py -3 20_flux.py` (sau `python 20_flux.py` dacă așa ai pornit Python în cap. 1).
+În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
+Rulează `python3 20_flux.py` pe macOS/Linux sau `py -3 20_flux.py` pe Windows.
 
-**Probă 1**
+Programul așteaptă fără să afișeze întrebări. Tastează fiecare rând și apasă Enter. Pornește din nou înainte de fiecare probă.
 
-Tastează rândurile de mai jos, cu Enter după fiecare:
+**Probă 1 — trei temperaturi.** Date de tastat:
 
 ```text
 3
@@ -66,6 +67,8 @@ Tastează rândurile de mai jos, cu Enter după fiecare:
 -9
 ```
 
+După `-4`, suma și maximul sunt ambele `-4`. La `-2`, maximul se schimbă. La `-9`, maximul rămâne `-2`, dar suma se schimbă.
+
 Rezultat în terminal:
 
 ```text
@@ -73,23 +76,13 @@ Total: -15
 Maxim: -2
 ```
 
-**Probă 2**
-
-Tastează rândurile de mai jos, cu Enter după fiecare:
-
-```text
-0
-```
-
-Rezultat în terminal:
+**Probă 2 — fără măsurători.** Tastează `0`. Rezultat:
 
 ```text
 Fara date
 ```
 
-**Probă 3**
-
-Tastează rândurile de mai jos, cu Enter după fiecare:
+**Probă 3 — o singură temperatură.** Date de tastat:
 
 ```text
 1
@@ -107,15 +100,39 @@ Maxim: -7
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20Exerci%C8%9Bii&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Exerci%C8%9Bii%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23exerci%25C8%259Bii%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-1. Ține evidența perechii (total, maxim) când n = 4, cu valorile 2, 2, 1, 5. Control: la primele două valori egale, maximul nu se schimbă. Indiciu: tabelul începe deja după citirea primei valori.
-2. Într-o copie inițializează maxim la 0 și rulează un test cu numai valori negative. Repară până când pentru -4, -2, -9 maximul redevine -2. Indiciu: maximul este întotdeauna una dintre valorile observate.
-3. Construiește un program care calculează minimul și numărul măsurătorilor de sub 0, fără listă. Teste: [−2, 0, −1] → minim −2, două sub 0; [5] → minim 5, zero sub 0; n = 0 → mesaj. Indiciu: ia în calcul și prima valoare când numeri negativele.
+Lucrează în copii ale exemplului.
+
+1. Notează `total` și `maxim` după fiecare temperatură din `[2, 2, 1, 5]`, cu `n = 4`.
+   - **Control:** La a doua valoare `2`, maximul nu se schimbă.
+   - **Indiciu:** Începe tabelul după prima citire.
+
+2. Schimbă `maxim = prima` în `maxim = 0`. Rulează și repară.
+   - **Test:** `[-4, -2, -9]` trebuie să dea `Maxim: -2`, nu `0`.
+   - **Indiciu:** Maximul trebuie să fie o valoare chiar citită.
+
+3. Calculează minimul și numărul temperaturilor sub `0`, fără să le păstrezi într-o listă.
+   - **Teste:** `[-2, 0, -1]` → minim `-2`, două sub `0`; `[5]` → minim `5`, zero sub `0`; `n = 0` → `Fara date`.
+   - **Indiciu:** Numără și prima valoare dacă e negativă.
 
 ## Verificare proprie
 
 [💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20Verificare%20proprie&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Verificare%20proprie%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23verificare-proprie%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
 
-Poți afișa apoi toate temperaturile în ordine inversă fără să le fi păstrat sau să le recitești? Ce compromis ai ales în exemplu?
+Ce păstrezi după fiecare citire? Ai putea afișa la final toate temperaturile în ordine inversă fără să le recitești?
+
+## Pentru curioși (opțional)
+
+[💬 Lasă feedback](https://github.com/nutrina/curs-python/issues/new?title=Lec%C8%9Bia%2020%3A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29&body=%2A%2ALec%C8%9Bia%3A%2A%2A%2020%20%E2%80%94%20Parcurgere%20f%C4%83r%C4%83%20memorarea%20tuturor%20valorilor%0A%2A%2ASec%C8%9Biunea%3A%2A%2A%20Pentru%20curio%C8%99i%20%28op%C8%9Bional%29%0A%2A%2ASursa%3A%2A%2A%20https%3A%2F%2Fgithub.com%2Fnutrina%2Fcurs-python%2Fblob%2Fmain%2Flectii%2F20-parcurgere-fara-memorarea-tuturor-valorilor%2FREADME.md%23pentru-curio%25C8%2599i-op%25C8%259Bional%0A%0A%2A%2AObserva%C8%9Bie%3A%2A%2A%0A%0A%2A%2ADac%C4%83%20un%20exemplu%20nu%20func%C8%9Bioneaz%C4%83%2C%20ce%20ai%20%C3%AEncercat%20%C8%99i%20ce%20rezultat%20ai%20ob%C8%9Binut%3F%2A%2A%0A%0A%3C%21--%20Nu%20include%20date%20personale.%20--%3E)
+
+Această secțiune nu intră în timpul orei și nu se evaluează. Resursele externe sunt în engleză.
+
+- [Listele în tutorialul Python](https://docs.python.org/3/tutorial/introduction.html#lists): compară păstrarea tuturor valorilor cu păstrarea unui rezumat.
+- [Liste cu Real Python](https://realpython.com/python-list/): vezi cum parcurgi valorile când alegi să le păstrezi.
+- Notația `O(...)` descrie cum crește munca sau memoria când cresc datele.
+- Pentru `n` temperaturi, treci o dată prin ele: timp `O(n)`.
+- Numărul de valori păstrate nu crește: spațiu suplimentar `O(1)`, dacă socotești un întreg ca o unitate.
+
+Pentru alte lecturi și pentru glosarul român–englez, vezi [Resurse suplimentare](../../ghid/resurse/README.md).
 
 ---
 
