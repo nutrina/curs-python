@@ -54,6 +54,8 @@ print("In ordine:", sorted(curat))
 print("Aparitii 18:", curat.count(18))
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 25_curatare.py`. Windows: `py -3 25_curatare.py`.
 Dacă în ghid ai folosit `python`, rulează `python 25_curatare.py`.
 

@@ -14,6 +14,23 @@ Nu ai nevoie să fi programat înainte. Începe cu capitolul 01: îți pregăte�
 
 Capitolele păstrează săptămânile din tabelul „Planificare calendaristică”, Informatică, clasa a IX-a, Științe ale naturii, 2026–2027, care indică programa aprobată prin O.M. nr. 3.716/2026. La fiecare capitol găsești unitatea și codurile competențelor asociate ei în planificare. S7 („Școala altfel”) și S29 („Școala verde”) nu au capitole de informatică aici. S35 și S36 rămân ore de consolidare.
 
+## Încearcă acum
+
+Pe [site-ul cursului](https://nutrina.github.io/curs-python/) poți rula acest program direct în browser.
+
+```python
+initiale = 3
+primite = 2
+total = initiale + primite
+print("Total:", total)
+```
+
+<!-- sandbox -->
+
+Schimbă numerele și apasă **Run** din nou.
+
+Aceasta este doar o mostră. Munca reală o faci pe calculatorul tău, începând cu [lecția 01](lectii/01-primul-tau-program-python/README.md).
+
 ## Înainte să începi
 
 - [De ce Python?](ghid/de-ce-python/README.md)

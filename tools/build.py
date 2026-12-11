@@ -30,14 +30,31 @@ def pages():
     yield from walk(config['nav'])
 
 
+SANDBOX = re.compile(r'^```python\n(.*?)^```\n+<!-- sandbox -->\n', re.S | re.M)
+SANDBOX_NOTE = ('!!! tip "Rulează în browser (opțional)"\n'
+                '    Apasă **Run** ca să încerci rapid codul. Poți schimba codul și rula din nou.\n'
+                '    Dacă programul cere date, browserul deschide o fereastră mică.\n'
+                '    Exercițiile le faci pe calculatorul tău, ca în lecția 01.\n\n')
+
+
+def sandboxes(text, *, note=True):
+    """Site only: a ```python block followed by `<!-- sandbox -->` becomes a Pyodide editor."""
+    return SANDBOX.sub(lambda m: (SANDBOX_NOTE if note else '') + '```pyodide\n' + m[1] + '```\n', text)
+
+
 def site():
     stage = BUILD / 'docs'
+    shutil.rmtree(stage, ignore_errors=True)
     stage.mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT / 'README.md', stage / 'README.md')
     shutil.copy2(ROOT / 'EXPORT.md', stage / 'EXPORT.md')
     shutil.copytree(ROOT / 'lectii', stage / 'lectii', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'ghid', stage / 'ghid', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'assets', stage / 'assets', dirs_exist_ok=True)
+    for page in stage.rglob('*.md'):
+        text = page.read_text(encoding='utf-8')
+        if '<!-- sandbox -->' in text:
+            page.write_text(sandboxes(text, note=page.name != 'README.md' or page.parent != stage), encoding='utf-8')
     shutil.rmtree(DIST / 'site', ignore_errors=True)
     zensical = Path(sys.executable).with_name('zensical')
     subprocess.run([str(zensical) if zensical.exists() else 'zensical', 'build', '--clean', '-f', 'mkdocs.yml'], cwd=ROOT, check=True)
@@ -46,12 +63,13 @@ def site():
 
 def intro_text():
     intro = (ROOT / 'README.md').read_text(encoding='utf-8').split('\n## Cuprins', 1)[0]
+    intro = re.sub(r'\n## Încearcă acum\n.*?(?=\n## )', '\n', intro, flags=re.S)
     return re.sub(r'<!-- DOWNLOADS:BEGIN -->.*?<!-- DOWNLOADS:END -->\n*', '', intro, flags=re.S).strip()
 
 
 def lesson_text(lesson, *, keep_feedback=False, online_files=False):
     content = lesson.read_text(encoding='utf-8')
-    content = re.sub(r'^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$', '', content, flags=re.M)
+    content = re.sub(r'^.*\[Cuprins\]\(\.\./\.\./README\.md\).*$|^---$|^<!-- sandbox -->\n', '', content, flags=re.M)
     if not keep_feedback:
         content = re.sub(r'^\[💬 Lasă feedback\].*$', '', content, flags=re.M)
     if online_files:

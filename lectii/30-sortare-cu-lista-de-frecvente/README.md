@@ -71,6 +71,8 @@ else:
     print("Scor in afara intervalului")
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 30_frecvente.py`. Windows: `py -3 30_frecvente.py`.
 Dacă în ghid ai folosit `python`, rulează `python 30_frecvente.py`.
 

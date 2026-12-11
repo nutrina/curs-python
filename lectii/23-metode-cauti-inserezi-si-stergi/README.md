@@ -55,6 +55,8 @@ print("Scos:", scos)
 print("Ramas:", coduri)
 ```
 
+<!-- sandbox -->
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 23_coada.py` pe macOS/Linux sau `py -3 23_coada.py` pe Windows.
 

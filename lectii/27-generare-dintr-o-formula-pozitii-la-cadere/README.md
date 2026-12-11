@@ -58,6 +58,8 @@ for i in range(0, 5):
 print("Metri:", observatii)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 27_cadere.py`. Windows: `py -3 27_cadere.py`.
 Dacă în ghid ai folosit `python`, rulează `python 27_cadere.py`.
 

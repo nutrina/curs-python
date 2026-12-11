@@ -145,6 +145,7 @@ Aceste resurse sunt în afara orei și nu se evaluează.
 - [Primele lecții de Python pentru analiza datelor (Software Carpentry, în engleză)](https://swcarpentry.github.io/python-novice-inflammation/) — vezi cum se încarcă și se rezumă date experimentale.
 - [Primii pași cu NumPy (documentația NumPy, în engleză)](https://numpy.org/doc/stable/user/absolute_beginners.html) — vezi cum poți calcula pe mai multe măsurători.
 - [Un tur al bibliotecii NumPy (Real Python, în engleză)](https://realpython.com/numpy-tutorial/) — explorează câteva moduri de a lucra cu date numerice.
+- [Google Colab (în engleză)](https://colab.research.google.com/) — un caiet Python online, bun pentru proiecte cu date, NumPy, pandas și grafice. Cere un cont Google; folosește contul școlii, dacă ai unul.
 - Scrie contoarele într-un fișier nou, de exemplu `raport33.txt`, folosind lecția 17. Sau compară `sorted(date)` cu selecția din lecția 29.
 
 [Mai multe resurse și glosar român–englez](../../ghid/resurse/README.md).

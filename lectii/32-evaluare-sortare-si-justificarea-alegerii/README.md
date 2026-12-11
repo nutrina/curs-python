@@ -52,6 +52,8 @@ print(in_ordine([2, 1, 4]))
 print(in_ordine([]))
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 32_ordine.py`. Windows: `py -3 32_ordine.py`.
 Dacă în ghid ai folosit `python`, rulează `python 32_ordine.py`.
 

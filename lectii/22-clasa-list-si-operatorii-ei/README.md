@@ -54,6 +54,8 @@ print("Program repetat:", luni * 2)
 print("Identice:", luni == marti)
 ```
 
+<!-- sandbox -->
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 22_operatori.py` pe macOS/Linux sau `py -3 22_operatori.py` pe Windows.
 

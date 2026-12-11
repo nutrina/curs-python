@@ -50,6 +50,8 @@ print("Urmatoarea:", urmatoarea.isoformat())
 print("Pauza:", interval.days)
 ```
 
+<!-- sandbox -->
+
 În terminal, intră în folderul fișierului (vezi [Pregătirea mediului](../../ghid/pregatire-mediu/README.md)).
 Rulează `python3 13_vizite.py` pe macOS/Linux sau `py -3 13_vizite.py` pe Windows.
 

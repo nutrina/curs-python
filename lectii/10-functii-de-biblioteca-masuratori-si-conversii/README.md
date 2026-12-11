@@ -53,6 +53,8 @@ print("Abatere:", abs(dx))
 print("Distanta:", round(lungime, 2))
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 10_masurare.py`
 - **Windows:** `py -3 10_masurare.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 10_masurare.py`.
 

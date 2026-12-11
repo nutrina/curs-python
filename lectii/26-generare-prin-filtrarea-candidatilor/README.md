@@ -53,6 +53,8 @@ for x in range(1, limita + 1):
 print("Marcaje:", marcaje)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 26_marcaje.py`. Windows: `py -3 26_marcaje.py`.
 Dacă în ghid ai folosit `python`, rulează `python 26_marcaje.py`.
 

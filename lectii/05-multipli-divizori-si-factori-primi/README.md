@@ -66,6 +66,8 @@ else:
     print("Intrare nevalida")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 05_factori.py`
 - **Windows:** `py -3 05_factori.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 05_factori.py`.
 

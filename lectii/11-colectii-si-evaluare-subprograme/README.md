@@ -57,6 +57,8 @@ print("Extreme:", min(masuratori), max(masuratori))
 print(sumar([]))
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 11_sumar.py`
 - **Windows:** `py -3 11_sumar.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 11_sumar.py`.
 

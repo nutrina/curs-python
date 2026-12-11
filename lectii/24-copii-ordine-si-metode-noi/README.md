@@ -59,6 +59,8 @@ ordonate.remove(7)
 print("Fara primul 7:", ordonate)
 ```
 
+<!-- sandbox -->
+
 macOS/Linux: `python3 24_copie.py`. Windows: `py -3 24_copie.py`.
 Dacă în ghid ai folosit `python`, rulează `python 24_copie.py`.
 

@@ -83,6 +83,8 @@ else:
     print("Intrare nevalida")
 ```
 
+<!-- sandbox -->
+
 - **macOS/Linux:** `python3 02_prag.py`
 - **Windows:** `py -3 02_prag.py`. Dacă în ghid ai verificat comanda `python`, folosește `python 02_prag.py`.
 
