@@ -8,13 +8,14 @@
   "theme": {
     "name": "material",
     "language": "ro",
+    "logo": "assets/raft/strip.svg",
+    "favicon": "assets/raft/strip.svg",
     "font": {
-      "text": "Inter",
-      "code": "JetBrains Mono"
+      "text": "Atkinson Hyperlegible",
+      "code": "Spline Sans Mono"
     },
     "palette": [
       {
-        "media": "(prefers-color-scheme: light)",
         "scheme": "default",
         "primary": "white",
         "accent": "indigo",
@@ -24,7 +25,6 @@
         }
       },
       {
-        "media": "(prefers-color-scheme: dark)",
         "scheme": "slate",
         "primary": "black",
         "accent": "indigo",
@@ -216,12 +216,17 @@
     "tables",
     "toc",
     "attr_list",
+    "md_in_html",
     "pymdownx.superfences",
     "pymdownx.highlight",
     "pymdownx.inlinehilite"
   ],
   "extra_css": [
+    "https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&display=swap",
     "assets/curs.css"
+  ],
+  "extra_javascript": [
+    "assets/culori.js"
   ],
   "plugins": [
     "search",

@@ -11,6 +11,8 @@ import subprocess
 import sys
 import tempfile
 
+import site_theme
+
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / '.build'
 DIST = ROOT / 'dist'
@@ -55,6 +57,7 @@ def site():
         text = page.read_text(encoding='utf-8')
         if '<!-- sandbox -->' in text:
             page.write_text(sandboxes(text, note=page.name != 'README.md' or page.parent != stage), encoding='utf-8')
+    site_theme.dress(stage, json.loads((ROOT / 'mkdocs.yml').read_text(encoding='utf-8'))['nav'])
     shutil.rmtree(DIST / 'site', ignore_errors=True)
     zensical = Path(sys.executable).with_name('zensical')
     subprocess.run([str(zensical) if zensical.exists() else 'zensical', 'build', '--clean', '-f', 'mkdocs.yml'], cwd=ROOT, check=True)
