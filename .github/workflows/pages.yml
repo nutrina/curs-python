@@ -10,6 +10,7 @@ on:
       - 'ghid/**'
       - 'assets/**'
       - 'tools/build.py'
+      - 'tools/site_theme.py'
       - 'mkdocs.yml'
       - 'requirements.txt'
       - '.github/workflows/pages.yml'
